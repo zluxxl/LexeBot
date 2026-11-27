@@ -16,8 +16,9 @@ them in one room, and approve what matters.
 This repository is the **local edition**: the app and its server run on your computer. There is no account, no
 sign-in and no hosted service behind it.
 
-> **Status: beta, a personal project.** It is used daily on Windows 11. Nothing here is a finished product, and
-> there are no ready-made installers: you build it from source.
+> **Status: beta, a personal project.** It is used daily on Windows 11. Nothing here is a finished product.
+
+**[Download for Windows](https://github.com/zluxxl/LexeBot/releases/latest)** (x64 installer, under *Assets*), or [run it from source](#run-it-from-source).
 
 <div align="center">
 <img src="docs/images/chat.png" alt="The LexeBot window: the bots and a group chat in the sidebar, and a chat in which the bot Nova drafts a newsletter with a comparison table" width="900">
@@ -117,10 +118,24 @@ Changed files carry the note `LexeBot: changed from OpenMausBot`; new files star
 
 - No account service and no Cloud: the edition that signs in to a private server is not published.
 - No phone app.
-- No update feed: the app never looks for updates. To ship installers of your own, see `electron/updater.mjs`
-  and `electron-builder.yml`.
+- No update feed: the app never looks for updates. To ship installers with a feed of your own, see
+  `electron/updater.mjs` and `electron-builder.yml`.
 - No `enterprise/` folder. The original keeps a source-available layer there under a separate license; it is
   removed, and the server runs as the open-source edition.
+
+## Install on Windows
+
+Take `LexeBot-<version>-setup.exe` from the [latest release](https://github.com/zluxxl/LexeBot/releases/latest) and run
+it. It installs for your user only and needs no administrator rights.
+
+- The installer is not code-signed, so Windows SmartScreen says "unknown publisher" on the first run. Choose
+  *More info*, then *Run anyway*, or check the file against the SHA-256 in the release notes first.
+- You still need an agent program installed and signed in, for example `claude` or `codex`; LexeBot finds it by
+  itself.
+- The app never looks for updates. For a newer version, download the next release and run it over the old one;
+  your bots and chats stay.
+- If you already use a LexeBot that signs in to an account, do not install this one over it: it would take that
+  app's place and has no sign-in.
 
 ## Run it from source
 
@@ -211,5 +226,5 @@ echter Agent, der über ein bereits angemeldetes Programm wie Claude Code oder C
 lokale Ausgabe: ohne Konto, ohne Anmeldung und ohne Server im Hintergrund. Jeder Bot hat einen eigenen Namen, eine eigene
 Figur, eigene Anweisungen, ein eigenes Gedächtnis und eigene Dateien; mehrere Bots arbeiten in einem Gruppenchat
 zusammen, und du legst fest, was sie ohne Rückfrage tun dürfen. LexeBot ist eine veränderte Kopie von
-OpenMausBot (Apache-Lizenz 2.0) und steht mit diesem Projekt in keiner Verbindung. Der Stand ist Beta; fertige
-Installer gibt es nicht, die App wird aus dem Quelltext gebaut.
+OpenMausBot (Apache-Lizenz 2.0) und steht mit diesem Projekt in keiner Verbindung. Der Stand ist Beta. Einen
+Installer für Windows gibt es unter [Releases](https://github.com/zluxxl/LexeBot/releases/latest).

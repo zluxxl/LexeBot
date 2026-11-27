@@ -6,8 +6,8 @@
 export const COMPUTER_ASK_TOOL = "turn_on_your_computer";
 /** The bots' tool that raises the card. */
 export const ASK_FOR_COMPUTER_TOOL = "ask_for_computer";
-// LexeBot: changed from OpenMausBot. Where a person gets the desktop app: this project's page, which says how to build it.
-export const DESKTOP_DOWNLOAD_URL = "https://github.com/zluxxl/LexeBot";
+// LexeBot: changed from OpenMausBot. Where a person gets the desktop app: this project's latest release.
+export const DESKTOP_DOWNLOAD_URL = "https://github.com/zluxxl/LexeBot/releases/latest";
 
 export const COMPUTER_NEEDS = ["screen", "folders", "terminal"] as const;
 export type ComputerNeed = (typeof COMPUTER_NEEDS)[number];
