@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Security invariant: the desktop app's own network stack (its windows, session.fetch, the updater's session) resolves
 // none of the blocked hosts. Chromium reads the switch at startup, so this module is imported before the app is ready.

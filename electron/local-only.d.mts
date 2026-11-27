@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 export const LOCAL_ONLY: true;
 export const SERVER_ROLE_ENV: "LEXEBOT_ROLE";
 export function serverRole(env?: NodeJS.ProcessEnv): boolean;

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Security invariant: this build never contacts the servers of the project it was forked from, in any role. On a
 // person's own computer it also never listens for anyone but that computer. A server its owner runs for their own

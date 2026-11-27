@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 import assert from "node:assert/strict";
 import dns from "node:dns";
 import { request } from "node:https";
