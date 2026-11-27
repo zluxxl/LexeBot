@@ -1,0 +1,10 @@
+{
+  "name": "lexebot-connector",
+  "private": true,
+  "type": "module",
+  "description": "Runs a LexeBot Cloud home on a server of its owner's, under LexeBot's control, over one outbound connection.",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=24"
+  }
+}
