@@ -39,7 +39,7 @@ const deepseekVoice = (cfg: AppConfig, voiceId?: string) => (deepseek.isDeepSeek
  * @returns The resolved VoiceProvider name.
  */
 export function voiceProvider(cfg: AppConfig): VoiceProvider {
-  // LexeBot: changed from OpenMausBot. Replies are read aloud by OpenAI alone, whatever an older settings file names.
+  // LexeBot: changed from the original. Replies are read aloud by OpenAI alone, whatever an older settings file names.
   if (OPENAI_ONLY) return "openai";
   const provider = cfg.tts?.provider;
   return provider === "deepseek" || provider === "gemini" || provider === "openai" || provider === "xai" || provider === "fish" || provider === "system" || provider === "chatterbox" ? provider : "elevenlabs";

@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { createServer } from "node:net";

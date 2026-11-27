@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { describe, expect, it } from "vitest";
 import { newBotApproval, newBotDefaultsSchema, resolveBotCreationDefaults } from "./new-bot-defaults.ts";
 import { parseConfigPatch } from "./config.ts";

@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import type { IncomingMessage } from "node:http";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // The New bot window, as the app opens it: /new-bot-preview.html
 import { StrictMode, useEffect } from "react";
 import { createRoot } from "react-dom/client";

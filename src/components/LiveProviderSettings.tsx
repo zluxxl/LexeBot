@@ -36,7 +36,7 @@ export function LiveProviderSettings({ locked = false, onSaving }: { locked?: bo
     }
   };
 
-  // LexeBot: changed from OpenMausBot. Live calls go through OpenAI alone, so there is nothing to choose.
+  // LexeBot: changed from the original. Live calls go through OpenAI alone, so there is nothing to choose.
   if (OPENAI_ONLY) return null;
   return (
     <div className="flex flex-col gap-2">

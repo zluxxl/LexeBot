@@ -151,7 +151,7 @@ afterAll(async () => {
   await removeTempDir(home);
 });
 
-// LexeBot: changed from OpenMausBot. The enterprise layer these cases load is not part of this repository; they run only where that folder exists.
+// LexeBot: changed from the original. The enterprise layer these cases load is not part of this repository; they run only where that folder exists.
 describe.skipIf(!existsSync(join(ROOT, "enterprise/server/workspace-access.ts")))("hosted bridge in the full server", () => {
   it("loads the optional hook before listening, redirects hosted navigation, and disables legacy sign-in", async () => {
     expect(log).toContain("enterprise edition for Fixture");

@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useCallback, useLayoutEffect, useMemo, useRef, useState } from "react";
 import { useAdvancedMode } from "@/lib/interface-mode";
 import { t } from "@/lib/i18n";

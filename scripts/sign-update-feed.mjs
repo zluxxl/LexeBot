@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: signs a release manifest (`release/latest.yml` -> `release/latest.yml.sig`) using the offline Ed25519
 // release private key (`LEXEBOT_UPDATE_SIGNING_KEY` or `~/.lexebot-release/update-signing.pem`) and verifies it
 // against the pinned public key in `electron/update-signature.mjs`.

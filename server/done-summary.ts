@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: concise completion summaries for finished-work notifications, especially on phones.
 // Short replies stay instant and synchronous; long or structured replies ask the bot's engine for a
 // crisp 1-2 sentence plain-text summary (with a tight timeout and deterministic fallback so a notice

@@ -39,7 +39,7 @@ function atLeast(version, minimum) {
  * only in the page's storage into the switch. Packaged builds only, never under the smoke tests or CI.
  */
 export function launchAnalyticsAllowed({ choice, firstLaunch, lastVersion, packaged, env }) {
-  // LexeBot: changed from OpenMausBot. Security: no usage analytics leave this computer.
+  // LexeBot: changed from the original. Security: no usage analytics leave this computer.
   if (LOCAL_ONLY) return false;
   if (!packaged || env.OMB_SMOKE_TEST === "1" || env.CI) return false;
   if (choice === true) return true;

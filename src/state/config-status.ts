@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // What GET /api/config tells the app about the server and its settings (re-exported by store.tsx).
 import type { EffortLevel, LiveSettings } from "../../shared/wire";
 import type { ImageComplexity, ImageProvider } from "../../shared/image-generation";

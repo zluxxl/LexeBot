@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useSyncExternalStore } from "react";
 
 import { api } from "@/state/api";

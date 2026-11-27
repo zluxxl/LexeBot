@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { act, createElement, Fragment, useEffect } from "react";
 import { createRoot, type Root } from "react-dom/client";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";

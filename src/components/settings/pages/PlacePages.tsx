@@ -188,7 +188,7 @@ export function DesktopsPage() {
     <AdvancedPagePart anchor="browser"><SettingsGroup label={t("settings.desktops.browserSection")} block="browser">
       <SettingsRows><BuiltInBrowserRow /><ServerSitesRow /><BrowserProxyRow />{ctx.advanced && <div data-settings-block="new-browser" className="contents"><NewBrowserSettings /></div>}</SettingsRows>
     </SettingsGroup></AdvancedPagePart>
-    {/* LexeBot: changed from OpenMausBot. Private desktops and desktops on own servers need a container program beside
+    {/* LexeBot: changed from the original. Private desktops and desktops on own servers need a container program beside
         the app, which only a computer has: an account's server has none, so its page offers neither them nor their details. */}
     {ctx.here && <AdvancedPagePart anchor="desktops"><AdminOnly><DesktopKinds /></AdminOnly></AdvancedPagePart>}
     <AdvancedPagePart anchor="browser"><BrowserProfilesRow /></AdvancedPagePart>

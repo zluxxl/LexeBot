@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useEffect, useRef, useState, type KeyboardEvent } from "react";
 import { Settings, X } from "lucide-react";
 

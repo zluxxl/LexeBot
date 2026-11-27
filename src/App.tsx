@@ -449,7 +449,7 @@ function Shell({ viewer }: { viewer: WelcomeViewer | null }) {
         data-look={framed ? "window" : undefined} className={framed ? "relative flex min-w-0 flex-1 flex-col overflow-hidden rounded-t-[12px] rounded-bl-[12px] bg-app" : "contents"}>
       {framed && strips}
       <div className={framed ? "relative flex min-h-0 flex-1 overflow-x-clip" : "contents"}>
-      {/* LexeBot: changed from OpenMausBot. A phone gets its own home (phone/PhoneHome.tsx) instead of the sidebar. */}
+      {/* LexeBot: changed from the original. A phone gets its own home (phone/PhoneHome.tsx) instead of the sidebar. */}
       {phoneLayout && <PhoneDoneToast drawerOpen={drawerOpen} onOpenThread={hideDrawer} />}
       {!calendarFocus && (phoneLayout ? <PhoneHome open={drawerOpen} onClose={closeDrawer} /> : <Sidebar
         collapseToIcons={collapseSidebar}
@@ -609,6 +609,6 @@ function Application() {
 export default function App() {
   const ended = useSessionEnded();
   if (ended) return <PairPage initialCode={null} reason={t("pair.sessionEnded")} />;
-  // LexeBot: changed from OpenMausBot. In the desktop app a person signs in to their LexeBot account first.
+  // LexeBot: changed from the original. In the desktop app a person signs in to their LexeBot account first.
   return <WorkspaceBackupRecovery><Application /></WorkspaceBackupRecovery>;
 }

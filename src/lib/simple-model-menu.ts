@@ -116,7 +116,7 @@ export function repeatedModelLabels(options: readonly ModelOption[]): Set<string
   return repeated;
 }
 
-// LexeBot: changed from OpenMausBot — keep one clean row per model in the menu; thinking levels live in the Thinking control below.
+// LexeBot: changed from the original — keep one clean row per model in the menu; thinking levels live in the Thinking control below.
 function listedModels(instance: InstanceInfo) {
   const signedOut = !isCustomOnly(instance) && needsSignIn(instance);
   const own: ModelChoice[] = signedOut ? [] : instance.models.options.filter((option) => !option.custom);
@@ -221,7 +221,7 @@ export function simpleModelMenu(input: SimpleMenuInput): SimpleMenu {
     };
   }
 
-  // LexeBot: changed from OpenMausBot — keep ready model providers ahead of non-active providers that still need sign-in or setup.
+  // LexeBot: changed from the original — keep ready model providers ahead of non-active providers that still need sign-in or setup.
   const rawGroups = (current ? [current, ...ordered.filter((instance) => instance !== current)] : ordered).flatMap((instance): MenuGroup[] => {
     const named = heading(instance, listed);
     const body = groupBody(instance, named.provider);

@@ -174,7 +174,7 @@ const TUNNEL_HELD = "tunnel_held";
 
 /** Null unless OMB_PHONE_RELAY=1, and when it cannot run here: the server works on without it either way. */
 export function startPhoneRelay(options: PhoneRelayOptions): PhoneRelay | null {
-  // LexeBot: changed from OpenMausBot. Security: no relay ever reaches this server.
+  // LexeBot: changed from the original. Security: no relay ever reaches this server.
   if (LOCAL_ONLY || options.env[PHONE_RELAY_ENV] !== "1") return null;
   const log = options.log ?? ((line: string) => console.log(line));
   if (options.refusal) {

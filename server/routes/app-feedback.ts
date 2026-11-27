@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: public REST routes (`/api/app-feedback`) and internal bot-tool route (`/api/internal/app-feedback`)
 // for the in-app Bugs & Changes board.
 import type { ServerResponse } from "node:http";

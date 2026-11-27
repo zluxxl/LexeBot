@@ -162,7 +162,7 @@ export async function chooseTheme(id: string | null): Promise<boolean> {
 
 /** The way back from any theme: drops it and wears the default skin, whatever the server says. */
 export function resetLook(): void {
-  // LexeBot: changed from OpenMausBot. The rescue keys also undo Darstellung's extra settings (accent, background, size…).
+  // LexeBot: changed from the original. The rescue keys also undo Darstellung's extra settings (accent, background, size…).
   resetLexeLook();
   applySkinChoice(DEFAULT_SKIN_CHOICE);
   wearTheme(null);

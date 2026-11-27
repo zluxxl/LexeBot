@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Written by scripts/gen-settings-places.ts from Settings' own index and the English catalog; edit those, then run it.
 
 /** A real place in Settings, as the person reads it in English. `advanced`: only Advanced mode shows it; `simplePath`:

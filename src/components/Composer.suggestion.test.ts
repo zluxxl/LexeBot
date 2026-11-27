@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 import { createElement } from "react";
 import { flushSync } from "react-dom";
 import { createRoot, type Root } from "react-dom/client";

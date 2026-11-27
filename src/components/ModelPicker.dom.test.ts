@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The Simple model menu in a real DOM, where effects run, focus moves and the menu floats in a portal.
 import { createElement } from "react";
 import { flushSync } from "react-dom";

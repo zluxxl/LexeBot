@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The tool groups a person turned off for a bot, as the bot's prompt and the app's Settings see them.
 import { effectiveToolsOff, TOOL_GROUP_LABELS, TOOL_GROUPS, type ToolGroup } from "../shared/tool-groups.ts";
 

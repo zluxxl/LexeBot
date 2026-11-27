@@ -512,7 +512,7 @@ export function profileMenuItems({
     attention: false,
     trailing: <span className="ui-button ui-button-sm ui-button-primary pointer-events-none flex h-6 shrink-0 items-center rounded-full px-2.5 text-[12px] font-medium">{updateTop.action}</span>,
   } : null;
-  // LexeBot: changed from OpenMausBot. Help, releases and feedback lead to upstream's own sites, which this app is not part of.
+  // LexeBot: changed from the original. Help, releases and feedback lead to upstream's own sites, which this app is not part of.
   const upstreamLinks: boolean = false;
   const help: SidebarMenuItem[] = [
     ...(upstreamLinks ? [{ key: "help", label: t("sidebar.menu.help"), icon: <HelpCircle size={16} />, onSelect: onHelp }] : []),
@@ -628,7 +628,7 @@ export function SidebarProfileMenu({ iconOnly = false, rail = false, circle = fa
     switchPlace: !besideRail && desktop && !remote && window.ogb?.workspaces && account?.place.switchable
       ? { key: "switch-place", label: t("sidebar.menu.switchPlace"), icon: <ArrowLeftRight size={16} />, chevron: true, onSelect: account.place.openMenu } : null,
     accounts: accountMenuItems(accounts),
-    // LexeBot: changed from OpenMausBot. Both Simple and Developer mode use the unified clean footer and keep every tool (including custom web panels) in the account menu.
+    // LexeBot: changed from the original. Both Simple and Developer mode use the unified clean footer and keep every tool (including custom web panels) in the account menu.
     ...(account || circle ? { simple: {
       tools: toolMenuItems({
         activeView: state.activeView,
@@ -676,7 +676,7 @@ export function SidebarProfileMenu({ iconOnly = false, rail = false, circle = fa
         openAppFeedbackPage();
       },
     } : null,
-    // LexeBot: changed from OpenMausBot. Announcements come from upstream's feed, which this app does not read: no empty page.
+    // LexeBot: changed from the original. Announcements come from upstream's feed, which this app does not read: no empty page.
     announcements: null,
     // Every Sign out asks first: "Sign out of LexeBot?" and what keeps running.
     signOut: accounts.view?.active ? null

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 import { spawn } from "node:child_process";
 import { createInterface } from "node:readline";
 import { existsSync, mkdirSync, readFileSync, realpathSync, rmSync, writeFileSync } from "node:fs";

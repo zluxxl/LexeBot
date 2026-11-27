@@ -108,7 +108,7 @@ type Session =
   | { phase: "listening"; mic: Mic; clip: ReturnType<typeof createClip>; live?: Live }
   | { phase: "transcribing"; abort: AbortController };
 
-// LexeBot: changed from OpenMausBot. Dictation writes while the person speaks. The recording is cut into phrases at
+// LexeBot: changed from the original. Dictation writes while the person speaks. The recording is cut into phrases at
 // short pauses; each phrase is heard once it ends, and the phrase still being spoken is heard again every
 // LIVE_EVERY_MS, so its words appear and grow in the box. Calls (an endpoint set) keep hearing one clip per turn.
 const LIVE_EVERY_MS = 1_100;
@@ -284,7 +284,7 @@ export const fishSpeech: SpeechBridge = {
     let stream: MediaStream | undefined;
     let mic: Mic;
     try {
-      // LexeBot: changed from OpenMausBot. The chosen microphone, never a game controller's jack by accident.
+      // LexeBot: changed from the original. The chosen microphone, never a game controller's jack by accident.
       stream = await openMicrophone({ echoCancellation: true, noiseSuppression: true, autoGainControl: true });
       const context = new AudioContext({ sampleRate: SAMPLE_RATE });
       mic = { stream, context, source: context.createMediaStreamSource(stream), processor: context.createScriptProcessor(FRAME_SAMPLES, 1, 1) };

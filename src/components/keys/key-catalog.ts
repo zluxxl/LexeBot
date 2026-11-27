@@ -216,7 +216,7 @@ export const KEY_CATALOG: readonly KeyEntry[] = [
     status: (config) => flag(config.savedKeys?.customImageApiKey ?? { configured: config.imageGen?.customKeyConfigured === true }) },
 ];
 
-// LexeBot: changed from OpenMausBot. Speech goes through OpenAI alone, with the one OpenAI key.
+// LexeBot: changed from the original. Speech goes through OpenAI alone, with the one OpenAI key.
 const REMOVED_SPEECH_KEYS: ReadonlySet<KeyId> = new Set<KeyId>(["elevenlabs", "geminiTts", "fishAudio"]);
 
 export function keyEntry(id: KeyId): KeyEntry {
@@ -267,7 +267,7 @@ export function savedState(entry: KeyEntry, config: ConfigStatus | null | undefi
 /** With Azure, a custom endpoint, Fish Audio, Gemini or ElevenLabs chosen, Live calls do not use the OpenAI key the Live calls row points at, so that row is
  * hidden. */
 export function keyHidden(id: KeyId, config: ConfigStatus | null | undefined): boolean {
-  // LexeBot: changed from OpenMausBot. Boat (boat.dev) is a paid cloud-desktop service of somebody else; the bots work on
+  // LexeBot: changed from the original. Boat (boat.dev) is a paid cloud-desktop service of somebody else; the bots work on
   // the person's own computers and server, so its key is not offered.
   if (REMOVED_SPEECH_KEYS.has(id) || id === "box") return true;
   const provider = config?.live?.provider;

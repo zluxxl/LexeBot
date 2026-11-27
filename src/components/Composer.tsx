@@ -140,7 +140,7 @@ export function Composer({
   const advanced = useAdvancedMode();
   // On a phone the composer is a dock: a round + (attach and every other tool), then one pill with the field, the mic and the voice button.
   const singleRow = useMediaQuery(PHONE_LAYOUT);
-  // LexeBot: changed from OpenMausBot. Developer mode uses Simple mode's clean single-row composer pill while keeping every developer tool in the + menu and active override chips.
+  // LexeBot: changed from the original. Developer mode uses Simple mode's clean single-row composer pill while keeping every developer tool in the + menu and active override chips.
   const simpleDock = !singleRow;
   const stacked = false;
   const sendKey = useSendKey(); const followUpDefault = useFollowUpDefault();

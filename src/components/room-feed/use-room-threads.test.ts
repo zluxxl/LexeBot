@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 import { describe, expect, it } from "vitest";
 import type { GroupTask } from "@/state/store";
 import type { RoomThreadSummary } from "../../../shared/room-threads";

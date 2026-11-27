@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Renderer-side state, live SSE sync, and API client for each bot's Notion-style focus sheet
 // as well as the dedicated full-page "Notizblätter" workspace across all bots.

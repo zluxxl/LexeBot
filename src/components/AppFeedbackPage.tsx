@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: dedicated in-app "Bugs & Änderungen" board where both users and bots record app bugs,
 // bot/tool problems, and change requests — with live sync, filters, notes, and Markdown export.
 import { useMemo, useState, type FormEvent } from "react";

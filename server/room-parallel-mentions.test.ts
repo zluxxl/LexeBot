@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 import { describe, expect, it } from "vitest";
 import { resolveMentions } from "../shared/room-mentions.ts";
 import { createRoomTranscript } from "./host/room-transcript.ts";

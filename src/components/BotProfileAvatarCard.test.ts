@@ -48,7 +48,7 @@ describe("BotProfileAvatarCard body picker", () => {
     }
   });
 
-  // LexeBot: changed from OpenMausBot. No Halloween or Diwali rows: only the everyday figures are offered.
+  // LexeBot: changed from the original. No Halloween or Diwali rows: only the everyday figures are offered.
   it("offers no festival rows", () => {
     const markup = renderCard(makeBot());
 

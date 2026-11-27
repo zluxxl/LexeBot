@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Security invariant: what a bot may do (its approval level, grants, tools, apps, folders, who may reach it) is on disk
 // after the next save of bots.json, whichever bot that save names. A save that serializes only the bots it names
 // compares this digest of every other bot with the one from the last write and serializes again any bot whose digest

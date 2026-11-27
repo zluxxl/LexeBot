@@ -223,7 +223,7 @@ export function SettingsNav({ ctx, place, pages, current, query, hits, keyHits, 
       </div>
       <div ref={listRef} onKeyDown={moveFocus} className={cn("settings-scroll flex min-h-0 flex-1 flex-col overflow-y-auto", narrow ? "px-2 pb-4 pt-1" : "px-3 pb-3 pt-3")}>
         {searching ? <SearchResults ctx={ctx} place={place} hits={hits} keyHits={keyHits} onKey={onKey} query={query} onHit={onHit} />
-          // LexeBot: changed from OpenMausBot. A phone's first page is sorted by what a phone person needs most.
+          // LexeBot: changed from the original. A phone's first page is sorted by what a phone person needs most.
           : phone ? <PhoneSettingsHome place={place} placeLine={placeLine} pages={pages} onOpen={onOpen} /> : OWNERS.map((owner, index) => {
           const group = pages.filter((page) => page.owner === owner && page.id !== lines[owner].page);
           const identity = lines[owner];

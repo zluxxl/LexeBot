@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: renderer-side REST client and SSE live-sync hook for the Website Hub (`/api/websites`).
 import { useCallback, useEffect, useState } from "react";
 

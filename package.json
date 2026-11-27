@@ -1,7 +1,7 @@
 {
   "name": "lexebot",
   "private": true,
-  "version": "1.10.8",
+  "version": "1.10.9",
   "description": "A local-first chat app for running a team of AI agents.",
   "author": {
     "name": "LexeBot"

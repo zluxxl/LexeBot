@@ -16,7 +16,7 @@ const SKIN_CHROME = Object.freeze({
   halloween: Object.freeze({ color: "#110d16", symbolColor: "#c2b3cc" }),
   diwali: Object.freeze({ color: "#100d1f", symbolColor: "#cdbfdc" }),
   aurora: Object.freeze({ color: "#0b0c0b", symbolColor: "#b4bab4" }),
-  // LexeBot: changed from OpenMausBot. LexeBot's own looks.
+  // LexeBot: changed from the original. LexeBot's own looks.
   gold: Object.freeze({ color: "#0f0d09", symbolColor: "#c9bfa6" }),
   neon: Object.freeze({ color: "#0d0716", symbolColor: "#c9b8e6" }),
   deepsea: Object.freeze({ color: "#04131a", symbolColor: "#a9cfd6" }),

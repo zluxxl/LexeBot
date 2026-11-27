@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: add/edit dialog for a website entry in the Website Hub.
 import { useEffect, useState, type FormEvent } from "react";
 import { X } from "lucide-react";

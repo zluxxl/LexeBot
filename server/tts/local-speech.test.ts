@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: the server's own speech recognition (local-speech.ts) and the route that prefers it over OpenAI.
 import { existsSync, readFileSync } from "node:fs";
 import { Readable } from "node:stream";

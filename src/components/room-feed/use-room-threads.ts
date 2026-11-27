@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { RoomThreadSummariesResponse, RoomThreadSummary } from "../../../shared/room-threads";
 import { api, type Group, type GroupTask } from "@/state/store";

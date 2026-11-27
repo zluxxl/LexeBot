@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import type { RefObject } from "react";
 import { ChevronRight, Pause, Plus, Search } from "lucide-react";
 

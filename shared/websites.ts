@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: shared types and limits for the Website Hub (workspace + live websites, categories, clients, and bot organization).
 
 export const WEBSITE_STATUSES = ["draft", "in_progress", "ready", "live"] as const;

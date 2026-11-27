@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: shared types, limits, sorting, and Markdown export for the in-app Bugs & Changes board
 // where both users and bots log app errors, bot/tool issues, and change requests.
 

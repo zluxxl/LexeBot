@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: lightweight next-reply ghost suggestion for the chat composer (press Tab to accept).
 // Generates one concise, natural follow-up user reply after a bot finishes a turn, using the
 // existing background text slot pool with a tight timeout and strict sanitization so it never

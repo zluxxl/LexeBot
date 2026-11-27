@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // This computer's server, started as the desktop app starts it (its private port emulated over Node's IPC), and servers of
 // the person's own (`lexebot serve`, nothing of LexeBot Cloud), each paired with this app as a pairing link pairs it.
 // Main's own wiring for the move to such a server (electron/own-home-main.mjs) sits between them, its requests carrying

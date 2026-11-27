@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 /** Groups of built-in tools a person can turn off for one bot (`Bot.toolsOff`), so its model is not sent their
  * definitions on every request. A trim, not a permission: a bot with a group on is held to the same rules as before. */
 // LexeBot: sheet (the bot's focus sheet), feedback (the Bugs & changes board) and websites (the Website hub) are groups too.

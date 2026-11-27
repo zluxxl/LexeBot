@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Every built-in tool a bot can be shown, by the switch that leaves it out. agents-tool-groups.test.ts holds every
 // catalog tool to exactly one entry here, so a new tool is placed on purpose.
 import { isToolGroup, type ToolGroup } from "../../shared/tool-groups.ts";

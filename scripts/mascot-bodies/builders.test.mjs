@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { describe, expect, it } from "vitest";
 
 import { BODY_DEFS, BODY_IDS } from "./builders.ts";

@@ -54,7 +54,7 @@ export function chatActivityMessages(messages: Message[], advanced: boolean, act
 }
 
 /** The chat header's Chat activity button and, once opened, its two switches and the way to the bot's run history. */
-// LexeBot: changed from OpenMausBot. Match Simple mode's clean circular header buttons with a floating popover so Developer controls stay 1 click away without cluttering the header.
+// LexeBot: changed from the original. Match Simple mode's clean circular header buttons with a floating popover so Developer controls stay 1 click away without cluttering the header.
 export function ChatActivityControls({ activity, botId, style }: { activity: ChatActivity; botId: string; style?: CSSProperties }) {
   const dispatch = useStoreDispatch();
   const [open, setOpen] = useState(false);

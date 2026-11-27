@@ -567,7 +567,7 @@ describe("Settings → Computers on an OMB Cloud home", () => {
 
   it("sets up a Local VM on a desktop or self-hosted server", () => {
     expect(cards()).toEqual(expect.arrayContaining(["Private desktops", "Setup"]));
-    // LexeBot: changed from OpenMausBot. No Boat card where no Boat key is saved.
+    // LexeBot: changed from the original. No Boat card where no Boat key is saved.
     expect(cards()).not.toContain("Cloud desktops");
   });
 

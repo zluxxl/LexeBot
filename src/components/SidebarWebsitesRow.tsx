@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Dedicated sidebar entry right below Notizblätter for Published Apps & Website Hub.
 import { Rocket } from "lucide-react";

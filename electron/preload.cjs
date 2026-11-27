@@ -386,7 +386,7 @@ const bridge = {
   /** Unlike window.open, this still works after an asynchronous API request. */
   openExternal: (url) => ipcRenderer.invoke("desktop:open-external", url),
   applySkin: (skin) => ipcRenderer.invoke("desktop:skin", skin),
-  // LexeBot: changed from OpenMausBot. Settings → Darstellung → Schriftgröße: the page's own zoom, 80 to 150 %.
+  // LexeBot: changed from the original. Settings → Darstellung → Schriftgröße: the page's own zoom, 80 to 150 %.
   setTextZoom: (factor) => { const value = Number(factor); if (Number.isFinite(value) && value >= 0.8 && value <= 1.5) webFrame.setZoomFactor(value); return Promise.resolve(true); },
   windowControls: {
     minimize: () => ipcRenderer.invoke("window:minimize"),

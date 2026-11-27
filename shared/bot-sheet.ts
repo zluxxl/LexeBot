@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Shared data contract for each bot's Notion-style focus sheet ("Blatt"):
 // interactive open/important items on top plus a free Markdown notes surface below.

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // The extra rows of Settings → Darstellung: accent colour, background, text size, corners, density, message style,
 // figures in the chat and motion (src/lib/lexe-look.ts).
 import { useRef, useState } from "react";

@@ -278,7 +278,7 @@ export function SettingsPage({ bot, derived, onOpen, editingInstructions = false
 
       <AdvancedSettingsRow />
 
-      {/* LexeBot: changed from OpenMausBot. Bot API card is not shown in the app. */}
+      {/* LexeBot: changed from the original. Bot API card is not shown in the app. */}
 
       <DefaultBotHideRow bot={bot} />
       {approval.dialogs}

@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The phone composer's round + and Advanced mode's quiet + (Composer.tsx): the + menu, with where the bot works when there is a choice.
 import type { ComponentProps } from "react";
 

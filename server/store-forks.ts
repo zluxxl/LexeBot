@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import type { GroupTask as GroupTaskRecord } from "../shared/wire.ts";
 import { newId } from "./contracts.ts";
 import * as mdb from "./message-db.ts";

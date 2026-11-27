@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The relocation guard's scan is the only VPS call this route makes; the mocked scan stands in for SSH
 // and lets each test mutate the store mid-scan deterministically.
 import { rmSync } from "node:fs";

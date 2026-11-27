@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // A bot's notification on the desktop app, shown by main. A page's own `new Notification` dies with the page: Electron 43
 // hands its click to the page that made it, so a banner clicked after a reload, an update or a move to another place does
 // nothing, and `window.focus()` from a page never raises a window (shell/browser/api/electron_api_browser_window.cc,

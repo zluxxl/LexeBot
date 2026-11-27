@@ -174,7 +174,7 @@ describe("Fish Audio listener", () => {
     expect(ends).toEqual([{ code: 0, reason: "completed" }]);
   });
 
-  // LexeBot: changed from OpenMausBot. Dictation writes while the person speaks: a phrase is heard at its pause, and the
+  // LexeBot: changed from the original. Dictation writes while the person speaks: a phrase is heard at its pause, and the
   // finished recording hands over every phrase together.
   it("hears a dictated phrase at its pause, then hands over the whole text when finished", async () => {
     await fishSpeech.speechStart();

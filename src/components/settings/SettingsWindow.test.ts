@@ -169,7 +169,7 @@ describe("the Settings window", () => {
     const simple = render("appearance");
     fixture.advanced = true;
     const advanced = render("appearance");
-    // LexeBot: changed from OpenMausBot. Chat width, font and the other look rows show in both modes; the window's
+    // LexeBot: changed from the original. Chat width, font and the other look rows show in both modes; the window's
     // layout rows stay Advanced.
     expect(simple).toContain("Chat width");
     expect(simple).toContain("Accent colour");

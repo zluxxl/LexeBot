@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot. Security: installs the local-only guard before any module can open a connection.
+// LexeBot: changed from the original. Security: installs the local-only guard before any module can open a connection.
 import "../electron/local-only.mjs";
 // Alias for `lexebot pair`: docs and images reference dist-server/pair-cli.js.
 import { main } from "./cli.ts";

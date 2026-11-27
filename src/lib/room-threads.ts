@@ -31,7 +31,7 @@ export function roomSpeakerIds(group: RoomThreads): string[] {
   return [...new Set(ids)];
 }
 
-// LexeBot: changed from OpenMausBot — hide internal parallel-mention lanes from thread lists unless open or waiting on the person.
+// LexeBot: changed from the original — hide internal parallel-mention lanes from thread lists unless open or waiting on the person.
 export function visibleRoomTasks(group: Pick<Group, "threadId" | "tasks">, bots: readonly Pick<Bot, "id" | "activity">[] = []): GroupTask[] {
   return (group.tasks ?? []).filter((task) => {
     if (!task.parallelLane) return true;

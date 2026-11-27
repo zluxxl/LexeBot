@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Anything that touches THIS computer (screen, files, logins, helpers, updater, local control) answers only the local server's UI.
 let localOrigin = null;
 

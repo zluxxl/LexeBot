@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Reusable Notion-style document body for a single bot's focus sheet: editable page title,
 // interactive open/important checklist, collapsible done section, and Markdown notes with live sync.

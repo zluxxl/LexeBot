@@ -91,7 +91,7 @@ describe("New bot", () => {
   });
 
   it("asks for the bot's name and look before making anything, and makes nothing when the person backs out", async () => {
-    // LexeBot: changed from OpenMausBot. Asked everywhere, with figure and colour.
+    // LexeBot: changed from the original. Asked everywhere, with figure and colour.
     const ask = vi.fn<() => Promise<NewBotChoice | null>>()
       .mockResolvedValueOnce({ name: "Quotes", color: "teal", mascotBody: "blob" }).mockResolvedValueOnce(null);
     setNewBotNameAsker(ask);

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Dedicated sidebar entry right below Inbox ("Notizblätter") that opens the clean full-page
 // Notion-style overview of all bots' open points, important remarks, and notes.

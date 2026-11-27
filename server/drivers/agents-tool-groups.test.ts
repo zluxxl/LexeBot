@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Every agents tool sits in exactly one switchable group or in the core, and turning a group off takes out that group's
 // tools and nothing else, byte for byte.
 import { describe, expect, it } from "vitest";

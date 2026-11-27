@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: built-in `app_feedback` tool on the agents MCP server. Lets every bot read and write to
 // the in-app Bugs & Changes board when users ask to note a bug/change or when a bot hits an app issue.
 import type { ToolCallContext, ToolCallResult } from "./agents-call.ts";

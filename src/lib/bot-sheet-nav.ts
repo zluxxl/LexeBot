@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Zero-dependency navigation state for both the per-bot side panel and the dedicated
 // full-page "Notizblätter" view, safe to import from state/thread-navigation without cycles.

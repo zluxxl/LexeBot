@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: renderer-side live store for Tab ghost-text reply suggestions (`reply.suggestion` SSE frames).
 import { useEffect, useState } from "react";
 

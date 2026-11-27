@@ -514,7 +514,7 @@ export function createManagedCompanionTunnel({
     },
 
     start(rawAccess) {
-      // LexeBot: changed from OpenMausBot. Security: this computer never gets a public address.
+      // LexeBot: changed from the original. Security: this computer never gets a public address.
       if (LOCAL_ONLY) return Promise.reject(new LocalOnlyError("The managed connection"));
       const requestedRevision = ++intentRevision;
       return serialize(async () => {

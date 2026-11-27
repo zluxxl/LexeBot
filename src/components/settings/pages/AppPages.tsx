@@ -160,7 +160,7 @@ function ThemePickerRow({ open, onToggle }: { open: boolean; onToggle: () => voi
 export function AppearancePage() {
   const { ctx, place, go, anchor } = useSettingsShell();
   const [themes, setThemes] = useState(anchor === "themes");
-  // LexeBot: changed from OpenMausBot. More to set here (lexe-look.ts); font and chat width no longer only in Advanced.
+  // LexeBot: changed from the original. More to set here (lexe-look.ts); font and chat width no longer only in Advanced.
   return <>
     <SettingsGroup label={t("settings.appearance.look")} block="look">
       <SettingsRows>

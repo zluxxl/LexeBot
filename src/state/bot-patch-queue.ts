@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import type { Bot, BotAnnouncement } from "./store";
 import { relayLink } from "../lib/relay-server";
 

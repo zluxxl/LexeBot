@@ -167,7 +167,7 @@ export function DevicesPage() {
   }, [anchor, devices]);
   const networkAction = nextNetworkStep(network, { check: () => void check() },
     { busy: c.busy, blocked: Boolean(blocked), platform: window.ogb?.platform });
-  // LexeBot: changed from OpenMausBot. No cloud desktops of a paid service here: under "servers" only the places and servers of the person's own.
+  // LexeBot: changed from the original. No cloud desktops of a paid service here: under "servers" only the places and servers of the person's own.
   const groups = groupByKind(devices, { all: true }).map((entry) => ({ ...entry, devices: needsFirst(entry.group === "servers" ? entry.devices.filter((device) => !device.sources.some((source) => source.type === "desktop")) : entry.devices) }))
     .filter((entry) => entry.group !== "servers" || entry.devices.length > 0);
   const needing = groups.flatMap((entry) => entry.devices.filter(needsPerson));
@@ -340,7 +340,7 @@ export function DevicesPage() {
       ? <AlwaysOnHomeSection c={c} state={state} blocked={blocked} onAddPhone={() => startPhone(null)}
         onAddComputer={() => startAdding("computer", "[data-always-on-add-computer]")} onConnect={() => startAdding("server", "[data-always-on-connect]")} />
       : <span data-settings-block="always-on" className="contents" />)}
-    {/* LexeBot: changed from OpenMausBot. No "open this computer to see its phones" row: everything is set here, in the account. */}
+    {/* LexeBot: changed from the original. No "open this computer to see its phones" row: everything is set here, in the account. */}
     {ctx.here && <OtherPlacesSection devices={devices} />}
   </>;
 }

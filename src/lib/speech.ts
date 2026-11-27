@@ -14,7 +14,7 @@ const deepseekSpeech: SpeechBridge = {
 };
 
 /** DeepSeek voice also hears through DeepSeek, on every computer that can listen at all. */
-// LexeBot: changed from OpenMausBot. Speech goes through OpenAI alone: the page records and the server asks OpenAI.
+// LexeBot: changed from the original. Speech goes through OpenAI alone: the page records and the server asks OpenAI.
 const OPENAI_ONLY: boolean = true;
 const deepseekHears = (config: ConfigStatus | null | undefined) => !OPENAI_ONLY && config?.tts?.provider === "deepseek";
 

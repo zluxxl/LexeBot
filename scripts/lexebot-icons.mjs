@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Draws LexeBot's app icon, the yellow glass Dot on a dark tile, and writes every size the desktop app, the installer
 // and the web page ask for:  node scripts/lexebot-icons.mjs

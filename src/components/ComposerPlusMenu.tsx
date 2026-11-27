@@ -174,7 +174,7 @@ export function ComposerPlusMenu({ onAttach, goal, teach, approval, callBotId, e
     ...(teach ? [{ key: "teach", label: t("composer.teachTask"), icon: <GraduationCap size={16} />, onSelect: teach } satisfies SidebarMenuItem] : []),
     ...extraItems,
     ...(approval ? [approvalItem(approval.name, approval.choice, simple)] : []),
-    // LexeBot: changed from OpenMausBot. A phone leaves out a mode that can't be used here: the call button starts Live then.
+    // LexeBot: changed from the original. A phone leaves out a mode that can't be used here: the call button starts Live then.
     ...(callBotId === undefined ? [] : CALL_MODES.filter((entry) => !(phone && entry.id === "turns" && turnsHelp)).map((entry, index): SidebarMenuItem => {
       const unavailable = entry.id === "turns" ? turnsHelp : null;
       return {
@@ -224,7 +224,7 @@ export function ComposerPlusMenu({ onAttach, goal, teach, approval, callBotId, e
       </button>
     );
   }
-  // LexeBot: changed from OpenMausBot. Use SidebarPopoverMenu whenever submenus/headings/separators (e.g. approval mode or place) are present so Developer controls work inside the clean single-row + button.
+  // LexeBot: changed from the original. Use SidebarPopoverMenu whenever submenus/headings/separators (e.g. approval mode or place) are present so Developer controls work inside the clean single-row + button.
   const hasRichItems = items.some((item) => Boolean(item.submenu || item.separatorBefore || item.heading));
   if (!circle && !quiet && !hasRichItems) return <ComposerMenu items={items} renderTrigger={trigger} />;
   return (

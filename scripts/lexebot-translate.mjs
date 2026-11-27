@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Fills a language pack's missing strings in batches, with the local Claude CLI. generate-locale.mjs sends a whole pack
 // in one request, which works for a few hundred strings and not for thousands.

@@ -12,7 +12,7 @@ export const BOT_BODY_IDS = [...MASCOT_BODY_IDS, ...CARVED_BODY_IDS, ...OBJECT_B
 export type BotBodyId = (typeof BOT_BODY_IDS)[number];
 
 /** The bodies a look picker always offers, in its order: the shapes, then the objects. */
-// LexeBot: changed from OpenMausBot. A look picker offers LexeBot's own figures; a bot saved with an object avatar keeps it.
+// LexeBot: changed from the original. A look picker offers LexeBot's own figures; a bot saved with an object avatar keeps it.
 export const EVERYDAY_BODY_IDS = [...MASCOT_BODY_IDS] as const;
 
 export const botBodySchema = z.enum(BOT_BODY_IDS);

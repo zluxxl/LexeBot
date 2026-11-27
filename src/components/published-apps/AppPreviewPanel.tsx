@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useEffect, useRef, useState } from "react";
 import { ExternalLink, RotateCw, X } from "lucide-react";
 

@@ -25,7 +25,7 @@ const controls = (popup: Element | null) => [...(popup?.querySelectorAll<HTMLEle
  * showing more of the page, centered once all of it fits. */
 function Picture({ slide, active }: { slide: WhatsNewSlide; active: boolean }) {
   return <div data-whats-new-picture={slide} className="relative aspect-[2/1] shrink-0 grow overflow-hidden bg-ink/[0.035] [@media(max-height:600px)]:hidden">
-    {/* LexeBot: changed from OpenMausBot. The Cloud slide's picture showed the original's name and logo, so it is not shipped. */}
+    {/* LexeBot: changed from the original. The Cloud slide's picture showed the original's name and logo, so it is not shipped. */}
     {slide === "pro" ? null : <TeamPicture active={active} />}
   </div>;
 }

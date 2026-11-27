@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Advanced mode's composer on a wider screen: the field on its own line, then one quiet footer row with a + that holds
 // every tool, the model, chips only for what this conversation changes, and on the right Context, the mic and one round
 // button that calls, or sends while there is something to send.

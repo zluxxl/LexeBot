@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useEffect, useState } from "react";
 import { openChatLink } from "@/components/ThreadRefs";
 import { onAndroidNotificationOpen, setAndroidVisibleThread, syncAndroidNotificationPrefs } from "@/lib/android-notifications";

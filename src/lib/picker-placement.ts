@@ -13,7 +13,7 @@ export interface PickerPlacement extends PickerSide {
 
 export const PICKER_GAP = 6;
 export const PICKER_MARGIN = 8;
-// LexeBot: changed from OpenMausBot — allow taller model menus when viewport room allows.
+// LexeBot: changed from the original — allow taller model menus when viewport room allows.
 export const PICKER_MAX_HEIGHT = 560;
 
 export function pickerPlacement(anchor: Box, menu: Size, viewport: Size, locked?: PickerSide, tallest = PICKER_MAX_HEIGHT): PickerPlacement {

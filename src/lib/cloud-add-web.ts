@@ -24,7 +24,7 @@ export function cloudWebHop(request: CloudAddRequest, place: { cloudHome: boolea
   return { url: withSource(buy.href, request.source), via: "web", plan };
 }
 
-// LexeBot: changed from OpenMausBot. This is the owner's own app: nothing of upstream's plans, Cloud or accounts is offered.
+// LexeBot: changed from the original. This is the owner's own app: nothing of upstream's plans, Cloud or accounts is offered.
 const CLOUD_REMOVED = true;
 
 export function openCloudOnWeb(request: CloudAddRequest, place: { cloudHome: boolean; teamCloudPage?: string }): void {

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: "Allow everything" on a server of the person's own that was connected by hand. It lent the screen and
 // commands but no folder at all, so the bots said they could not get at the person's folders. Now it lends the home
 // folder with editing and every other drive whole, a computer allowed before gets them by itself after the update, and a

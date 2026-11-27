@@ -6,7 +6,7 @@ import { InstanceProviderMark } from "./ProviderIcons";
 
 type BotModelTarget = Pick<Bot, "modelSelection"> & Partial<Pick<Bot, "threadId" | "tasks">>;
 
-// LexeBot: changed from OpenMausBot — prefer the active thread's model over the bot's fallback default.
+// LexeBot: changed from the original — prefer the active thread's model over the bot's fallback default.
 export function activeBotModelSelection(bot: BotModelTarget): Bot["modelSelection"] {
   const task = bot.threadId ? bot.tasks?.find((candidate) => candidate.threadId === bot.threadId) : undefined;
   return task?.modelSelection ?? bot.modelSelection;

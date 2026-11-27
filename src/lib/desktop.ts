@@ -11,7 +11,7 @@ const browserCapabilities: DesktopCapabilities = {
     interaction: "none",
     reasonCode: "desktop-app-required",
   },
-  // LexeBot: changed from OpenMausBot. Speech goes through OpenAI alone: the page records and the server asks OpenAI.
+  // LexeBot: changed from the original. Speech goes through OpenAI alone: the page records and the server asks OpenAI.
   // "fish-audio" is the engine's internal name for "the page records".
   dictation: { available: true, engine: "fish-audio", onDevice: false },
   localComputer: {

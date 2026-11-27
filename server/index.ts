@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot. Security: installs the local-only guard before any module can open a connection.
+// LexeBot: changed from the original. Security: installs the local-only guard before any module can open a connection.
 import "../electron/local-only.mjs";
 import { chooseParallelLane, parallelContext, parallelLaneAnswers, parallelLaneText, parallelLaneTitle, parallelMentionsEnabled, parallelLaneFailedSince, parallelNotice, parallelNoteMark, parallelRequestIsLatest, parallelRequestOf, parallelStage, PARALLEL_LANE_SLOTS, type ParallelRun } from "./room-parallel-mentions.ts";
 // Import first: it reads a Cloud home's secrets off the launcher's pipe before any module can start a process.
@@ -903,7 +903,7 @@ function sharedComputerPrincipal(capability: Pick<InternalCapability, "botId" | 
   return direct ?? roomLender(own, capability);
 }
 /**
- * LexeBot: changed from OpenMausBot, where a lent computer was for one-on-one conversations only. On a server that is one
+ * LexeBot: changed from the original, where a lent computer was for one-on-one conversations only. On a server that is one
  * person's own, a room member's turn may use the computers that person lends when the run it belongs to answers a line
  * they typed there themselves: the harness's own record of the run names that line (roomRun: set only for a person's own
  * chat line, never for a program's, a routine's, a webhook's or another bot's), the line carries no mark of having come
@@ -10805,7 +10805,7 @@ function placeParallelCopy(group: GroupRecord, bot: BotRecord, laneText: string,
   return { lane, waits: false };
 }
 
-// LexeBot: changed from OpenMausBot. See server/room-parallel-mentions.ts for why each bot gets a thread of its own.
+// LexeBot: changed from the original. See server/room-parallel-mentions.ts for why each bot gets a thread of its own.
 function startParallelMentions(group: GroupRecord, mainThreadId: string, text: string, responders: BotRecord[], options: StartGroupTurnOptions, request: Message, replyTo?: ReplyTarget) {
   const language = threadLanguage(mainThreadId);
   const note = (line: string, ok: boolean) => store.appendMessage(mainThreadId, { role: "bot", kind: "activity", tool: { name: parallelNotice(line), ok } });
@@ -11120,7 +11120,7 @@ function startGroupTurn(
         .catch(() => undefined);
     }
   };
-  // LexeBot: changed from OpenMausBot. A line a person typed themself that @-names several bots is worked on by all of
+  // LexeBot: changed from the original. A line a person typed themself that @-names several bots is worked on by all of
   // them at once, each in a thread of its own beside this one (room-parallel-mentions.ts); the round below would run them
   // one after another. Not split: a program's or a call's line (the members of a call hear each other in turn), a goal, a
   // batch of lines that waited together, a room where each member speaks several times a round, a line written inside

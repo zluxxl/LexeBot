@@ -42,7 +42,7 @@ export const SKIN_IDS = [
   "halloween",
   "diwali",
   "aurora",
-  // LexeBot: changed from OpenMausBot. LexeBot's own looks.
+  // LexeBot: changed from the original. LexeBot's own looks.
   "gold",
   "neon",
   "deepsea",

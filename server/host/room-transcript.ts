@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { DRAIN_COALESCE_MAX_ITEMS } from "../admission.ts";
 import { digestPromptLine } from "../digest.ts";
 import { escapeNotes, peerProvenanceNote, webhookPostNote } from "../peer-provenance.ts";

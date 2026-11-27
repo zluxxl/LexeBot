@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Persistent per-bot Notion-style sheet stored as `sheet.json` inside each bot's workspace folder
 // (travels automatically with backups and bot moves). Supports conflict-safe hash saves, atomic

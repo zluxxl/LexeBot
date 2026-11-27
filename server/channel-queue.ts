@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Follow-ups sent while a channel works stay off the transcript until it settles, so the current responder cannot appear
 // to answer words it never saw.
 

@@ -1,4 +1,4 @@
-# LexeBot: this file is new, not part of OpenMausBot.
+# LexeBot: this file is new.
 # Starts LexeBot from source. Its data is in ~.lexebot and %APPDATA%lexebot, its logs in %LOCALAPPDATA%LexeBotlogs.
 # The ports differ from the 8799 the original app uses, so both can run on one computer.
 $ErrorActionPreference = "Stop"

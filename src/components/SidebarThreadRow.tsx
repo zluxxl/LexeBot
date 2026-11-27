@@ -384,7 +384,7 @@ export const SidebarThreadRow = memo(function SidebarThreadRow({ task, ownerId, 
     window.addEventListener("resize", keepOnScreen);
     return () => { observer?.disconnect(); window.removeEventListener("resize", keepOnScreen); };
   }, [menu]);
-  // LexeBot: changed from OpenMausBot — put byline quietly below the title so thread names stay readable.
+  // LexeBot: changed from the original — put byline quietly below the title so thread names stay readable.
   const heading = <span className={cn("flex min-w-0 flex-1 flex-col", panel && "pe-6")}>
     <span className="flex min-w-0 items-center gap-1.5">
       <span dir="auto" className={cn("min-w-0 flex-1 max-w-max truncate", task.unread && "font-semibold text-ink", (closed || archived || snoozed) && !current && "text-ink-tertiary")}>{displayTitle}</span>

@@ -214,7 +214,7 @@ const hostEnvironment = () => Object.fromEntries(["PATH", "PATHEXT", "HOME", "US
 const driverEnvironment = () => ({ ...hostEnvironment(), ...Object.fromEntries(["LOCALAPPDATA", "APPDATA", "ProgramData", "SystemDrive", "windir"]
   .filter(key => process.env[key]).map(key => [key, process.env[key]])) });
 
-/** LexeBot: changed from OpenMausBot, where a command on Windows got eight variables. A command runs as the person on
+/** LexeBot: changed from the original, where a command on Windows got eight variables. A command runs as the person on
  * their own computer (unrestricted once the terminal is lent), and Windows programs need the rest to work at all: without
  * APPDATA, LOCALAPPDATA, ProgramFiles or ComSpec, npm, git's sign-in, winget, Python and many installers fail. So a
  * Windows command gets the app's environment, less what is this app's own or reads like a secret. */
@@ -247,7 +247,7 @@ export async function sharedCommand(command, cwd, signal, seconds = COMMAND_SECO
     const windows = process.platform === "win32";
     // PowerShell searches third-party modules before its own cmdlets, so a cold `echo` can exhaust the deadline: prefer built-ins.
     // A ScriptBlock wrapper would lose native failure status, so a child CLI runs the original text.
-    // LexeBot: changed from OpenMausBot. The console answers in UTF-8, so a name with an umlaut reaches the bot as it is
+    // LexeBot: changed from the original. The console answers in UTF-8, so a name with an umlaut reaches the bot as it is
     // (in the console's own code page the bot got "Übersicht" with its first letter unreadable, and could not open what it had listed);
     // and programs installed since this app started are found (the machine's and the person's PATH, read now).
     const script = windows

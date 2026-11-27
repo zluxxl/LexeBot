@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: persistent store for the in-app Bugs & Changes tracker (user reports + bot issue reports).
 // Stored atomically in `<dataDir>/app-feedback.json` with secret redaction so credentials never enter the board.
 import { randomBytes } from "node:crypto";

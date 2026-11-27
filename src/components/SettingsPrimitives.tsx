@@ -139,7 +139,7 @@ export function SettingRow({
           </div>
           {children != null && children !== false && (
             <div data-settings-control="" className={cn("ml-auto flex shrink-0 items-center gap-2 self-center", CONTROL_FIT,
-              // LexeBot: changed from OpenMausBot. On a phone a wide control never pushes the page past the screen: it wraps
+              // LexeBot: changed from the original. On a phone a wide control never pushes the page past the screen: it wraps
               // its row or scrolls sideways.
               "max-md:max-w-full max-md:overflow-x-auto max-md:py-1 max-md:[scrollbar-width:none]", quiet && "pointer-events-none opacity-40")} {...(quiet ? { inert: true } : {})}>{children}</div>
           )}

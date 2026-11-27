@@ -70,7 +70,7 @@ let audio: HTMLAudioElement | null = null;
 const defaults: LiveMediaDeps = {
   getUserMedia: (constraints) => {
     if (!globalThis.navigator?.mediaDevices?.getUserMedia) return Promise.reject(new LiveUnsupportedError(t("call.live.unsupported")));
-    // LexeBot: changed from OpenMausBot. The chosen microphone, never a game controller's jack by accident.
+    // LexeBot: changed from the original. The chosen microphone, never a game controller's jack by accident.
     return openMicrophone(typeof constraints.audio === "object" ? constraints.audio : {});
   },
   createPeer: () => {
@@ -176,7 +176,7 @@ export function endNotice(reason: LiveEndReason | undefined): { text: string; dr
 }
 
 function inWebBrowser(capabilities: DesktopCapabilities): boolean {
-  // LexeBot: changed from OpenMausBot. Dictation now works in a browser too, so the screen preview, which only the
+  // LexeBot: changed from the original. Dictation now works in a browser too, so the screen preview, which only the
   // desktop app has, tells the two apart.
   return capabilities.screenPreview?.reasonCode === "desktop-app-required" || capabilities.dictation.reasonCode === "desktop-app-required";
 }

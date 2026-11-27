@@ -795,7 +795,7 @@ export function AccessSection({
 
       {!draft && shows("teamFiles") && state.config?.team && <TeamFilesCard bot={bot} patch={patch} />}
 
-      {/* LexeBot: changed from OpenMausBot. Bot API card is not shown in the app. */}
+      {/* LexeBot: changed from the original. Bot API card is not shown in the app. */}
 
       {!draft && shows("webhooks") && <div className="rounded-xl bg-card p-4">
         <div className="text-[15px] font-medium text-ink">{t("botAccess.webhooks.title")}</div>

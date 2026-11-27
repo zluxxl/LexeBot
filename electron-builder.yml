@@ -6,7 +6,7 @@ protocols:
   - name: LexeBot package install
     schemes: [lexebot]
 
-# LexeBot: changed from OpenMausBot. This build has no update feed, so nothing is published and the app never
+# LexeBot: changed from the original. This build has no update feed, so nothing is published and the app never
 # looks for an update (electron/updater.mjs, OWN_UPDATE_FEED). To ship installers of your own, add a `publish`
 # block with `provider: generic` and your https folder here, and name the same address there.
 

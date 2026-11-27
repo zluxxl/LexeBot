@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: cryptographic Ed25519 verification for generic update feeds (`latest.yml` + `latest.yml.sig`).
 // Even if the update host or DNS is compromised, an unsigned or tampered installer is never executed.
 import { createHash, verify as cryptoVerify } from "node:crypto";

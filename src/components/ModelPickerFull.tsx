@@ -78,7 +78,7 @@ export function FollowBotModelRow({ name, model, follows, onPick }: { name: stri
   );
 }
 
-// LexeBot: changed from OpenMausBot — match SimpleModelMenu's recessed search pill.
+// LexeBot: changed from the original — match SimpleModelMenu's recessed search pill.
 export function ModelSearch({ value, onChange, local }: { value: string; onChange: (value: string) => void; local: boolean }) {
   return (
     <div className="shrink-0 px-2.5 pb-1.5 pt-1">

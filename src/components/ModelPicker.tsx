@@ -246,7 +246,7 @@ export function ModelPicker({
   const inside = useRef({ contains: (target: unknown) => [rootRef.current, menuRef.current].some((node) => node?.contains(target as Node)) });
 
   const floating = typeof document !== "undefined";
-  // LexeBot: changed from OpenMausBot. Developer mode defaults to the clean SimpleModelMenu with scope toggle, refresh, and full-view access for API keys & local models.
+  // LexeBot: changed from the original. Developer mode defaults to the clean SimpleModelMenu with scope toggle, refresh, and full-view access for API keys & local models.
   const simpleView = !fullView;
   const popoverWidth = simpleView ? SIMPLE_POPOVER_WIDTH : POPOVER_WIDTH;
   useLayoutEffect(() => {
@@ -600,7 +600,7 @@ export function ModelPicker({
     title: `${summary}${followLine}${attentionLine}${busyLine}`,
   };
 
-  // LexeBot: changed from OpenMausBot. Use SimpleModelTrigger in both modes for a clean unified header pill.
+  // LexeBot: changed from the original. Use SimpleModelTrigger in both modes for a clean unified header pill.
   const trigger = <SimpleModelTrigger {...triggerProps} active={active} selection={selection} attention={attention} contained={contained} size={size} folded={folded} summary={summary} />;
 
   const simpleMenu = simpleView ? simpleModelMenu({

@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The conversations that are finished and already read, under the Inbox's active list, so a thread the person
 // just read stays findable for a while instead of vanishing. Nothing here is stored: a thread qualifies while it is
 // idle, has nothing unread and is not archived, and the ten most recent ones are shown.

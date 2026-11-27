@@ -181,7 +181,7 @@ function UsageOverview({ engine }: { engine: string | undefined }) {
   const [picked, setPicked] = useState<string>();
   const shown = limits.find((limit) => limit.engine === picked) ?? limits.find((limit) => limit.engine === engine);
   const now = Date.now();
-  // LexeBot: changed from OpenMausBot — compact single-row segmented pill switcher for usage limits.
+  // LexeBot: changed from the original — compact single-row segmented pill switcher for usage limits.
   return (
     <div className="flex flex-col gap-2">
       {limits.some((limit) => limit.engine !== engine) && (

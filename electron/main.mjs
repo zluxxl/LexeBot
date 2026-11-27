@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot. Security: installs the local-only guard before any module can open a connection.
+// LexeBot: changed from the original. Security: installs the local-only guard before any module can open a connection.
 import { LOCAL_ONLY, upstreamLink } from "./local-only.mjs"; import "./local-only-main.mjs";
 import { launchRecord } from "./launch-record-main.mjs"; import { app, autoUpdater as nativeAutoUpdater, BrowserWindow, Tray, WebContentsView, clipboard, desktopCapturer, dialog, globalShortcut, ipcMain, Menu, nativeImage, Notification, net, powerMonitor, powerSaveBlocker, safeStorage, screen, session, shell, systemPreferences, utilityProcess, nativeTheme } from "electron"; import { createBrowserPanes, fromAppWindow } from "./browser-pane-main.mjs";
 import { createRequire } from "node:module";
@@ -135,7 +135,7 @@ const { MIN_BOUNDS, normalizeUnreadCount, resolveWindowState } = require("./wind
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 // vite binds IPv4; a bare "localhost" can resolve to ::1.
 const DEV_URL = process.env.ELECTRON_START_URL ?? "http://127.0.0.1:5199";
-// LexeBot: changed from OpenMausBot. A source run follows OMB_PORT, so it never talks to another install on 8799.
+// LexeBot: changed from the original. A source run follows OMB_PORT, so it never talks to another install on 8799.
 let SERVER_PORT = (!app.isPackaged && Number(process.env.OMB_PORT)) || 8799;
 const APP_ICON = path.join(__dirname, "resources/app-icon.png");
 let desktopViewerWindow = null;
@@ -844,7 +844,7 @@ async function readCloudOfferBrand() {
   refreshApplicationMenu();
 }
 function cloudOffersAllowed() {
-  // LexeBot: changed from OpenMausBot. This is the owner's own app: nothing of upstream's plans, Cloud or accounts is offered.
+  // LexeBot: changed from the original. This is the owner's own app: nothing of upstream's plans, Cloud or accounts is offered.
   return !LOCAL_ONLY && app.isPackaged && !desktopRemoteAccess && brandedBuild === false;
 }
 async function cloudOffersReady() {
@@ -2001,7 +2001,7 @@ function createWindow({ deferNavigation = false } = {}) {
   });
 
   win.webContents.setWindowOpenHandler(({ url }) => {
-    // LexeBot: changed from OpenMausBot. A link to upstream's own sites opens nothing.
+    // LexeBot: changed from the original. A link to upstream's own sites opens nothing.
     if (upstreamLink(url)) return { action: "deny" };
     try {
       void shell.openExternal(externalLinkUrl(url)).catch(() => {
@@ -2368,7 +2368,7 @@ const talk = installTalk({ ipcMain, localOnly, localOrHome, BrowserWindow, apple
 
 ipcMain.handle("companion:state", localOnly("companion:state", () => desktopCompanionState()));
 function managedRemoteAccessRefusal() {
-  // LexeBot: changed from OpenMausBot. Security: nothing outside this computer reaches it, phones included.
+  // LexeBot: changed from the original. Security: nothing outside this computer reaches it, phones included.
   if (LOCAL_ONLY) return "Remote access is switched off: this app runs only on this computer.";
   const policy = managedDesktop?.policy?.();
   return policy?.remoteAccess === false ? `${policy.organizationName} does not allow remote access to this computer.` : null;

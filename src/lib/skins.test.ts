@@ -54,7 +54,7 @@ describe("skins", () => {
   it("selects a code-only light or dark palette in every nearest skin", () => {
     for (const id of SKIN_IDS) {
       const body = css.match(new RegExp(`\\[data-skin="${id}"\\]\\s*\\{([^}]*)\\}`))?.[1] ?? "";
-      // LexeBot: changed from OpenMausBot. Sakura and Arktis are light too.
+      // LexeBot: changed from the original. Sakura and Arktis are light too.
       const scheme = ["atelier", "lagoon", "linen", "daylight", "meadow", "pop", "sakura", "arctic"].includes(id) ? "light" : "dark";
       expect(body).toContain(`--code-color-scheme: ${scheme};`);
     }
@@ -103,7 +103,7 @@ describe("skins", () => {
   );
 
   it("adds Aurora last of the original skins, dark, with its light field kept off the picker miniature", () => {
-    // LexeBot: changed from OpenMausBot. LexeBot's own skins follow Aurora.
+    // LexeBot: changed from the original. LexeBot's own skins follow Aurora.
     expect(SKIN_IDS[12]).toBe("aurora");
     expect(SKIN_IDS.slice(13)).toEqual(["gold", "neon", "deepsea", "sunset", "glass", "terminal", "sakura", "arctic"]);
     expect(SKINS.find((s) => s.id === "aurora")?.name).toBe("Aurora");

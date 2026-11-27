@@ -94,7 +94,7 @@ export function DetailsTab({ bot, derived, onOpen }: {
 
       <TryAsking bot={bot} />
 
-      {/* LexeBot: changed from OpenMausBot. A phone has these in the chat's ⋯ menu already: no second copy here. */}
+      {/* LexeBot: changed from the original. A phone has these in the chat's ⋯ menu already: no second copy here. */}
       {conversationItems.length > 0 && (
         <section data-panel-card="conversation" className="max-md:hidden">
           <CardLabel>{t("botPanel.section.conversation")}</CardLabel>

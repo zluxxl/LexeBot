@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import type { ReactNode } from "react";
 
 import { cn } from "@/lib/cn";

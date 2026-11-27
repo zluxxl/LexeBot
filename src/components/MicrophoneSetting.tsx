@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 import { useEffect, useRef, useState } from "react";
 import { t } from "@/lib/i18n";
 import { isController, listMicrophones, microphoneChoice, openMicrophone, setMicrophoneChoice, type Microphone } from "@/lib/microphone";

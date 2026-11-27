@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // The extra look settings of Settings → Darstellung: accent colour, background, text size, corners, density, message
 // style, figures in the chat, motion and the figures' gaze. Kept per device in localStorage, like the skin and the font,
 // and worn as data attributes on <html> (styles.css, "LexeBot looks").

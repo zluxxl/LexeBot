@@ -10,9 +10,6 @@ vulnerability**. The report stays visible only to you and the maintainer until a
 This is a personal project maintained in spare time. You will get an answer as soon as possible, but there is no
 guaranteed response time.
 
-LexeBot is a modified copy of OpenMausBot. A problem that also exists in the original should be reported to that
-project as well, through its own security policy.
-
 ## Scope notes for researchers
 
 - The harness server binds **127.0.0.1 only**. Packaged builds allow anonymous loopback reads, but

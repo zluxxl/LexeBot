@@ -219,7 +219,7 @@ export function useChatMoreItems(profile: Bot, phoneHeader = false): { items: Si
       onSelect: () => dispatch({ type: "toggleInspector" }),
     } satisfies SidebarMenuItem]),
   ];
-  // LexeBot: changed from OpenMausBot. A phone's menu keeps what a phone is for: no template, no .md file, no usage,
+  // LexeBot: changed from the original. A phone's menu keeps what a phone is for: no template, no .md file, no usage,
   // activity or inspector panels.
   const PHONE_DROPS = new Set([TEMPLATE_ITEM, "download", "usage", "activity", "inspector"]);
   const shown = phoneHeader ? items.filter((item) => !PHONE_DROPS.has(item.key)).map((item, index, list) => (item.key === "copy" ? { ...item, heading: undefined, separatorBefore: list[index - 1]?.key.startsWith("share") !== true } : item)) : items;
@@ -240,7 +240,7 @@ function RoundChatMoreMenu({ bot, phoneHeader }: { bot: Bot; phoneHeader: boolea
           data-testid="chat-more"
           className={cn(
             "flex size-9 items-center justify-center rounded-full",
-            // LexeBot: changed from OpenMausBot. In the phone's slim head the ⋯ is a clean round icon target.
+            // LexeBot: changed from the original. In the phone's slim head the ⋯ is a clean round icon target.
             phoneHeader ? cn("size-10 rounded-full transition-colors active:bg-ink/[0.1]", open && "bg-ink/[0.08]") : advanced ? "bg-raised/50 transition-colors hover:bg-raised" : cn(ELEVATED_CONTROL, ELEVATED_HOVER, open && ELEVATED_OPEN),
             !phoneHeader && "max-md:size-9 max-md:border max-md:border-hairline max-md:bg-card",
             open || on ? "text-accent" : "text-ink",

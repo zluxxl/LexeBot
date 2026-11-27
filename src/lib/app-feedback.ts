@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: renderer-side live SSE state & REST client for the in-app Bugs & Changes board.
 import { useCallback, useEffect, useState } from "react";
 

@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowUpRight, Eye, FolderOpen, Globe, MessageSquare, Pencil, Plus, Search, Trash2 } from "lucide-react";
 

@@ -156,7 +156,7 @@ export const GroupListItem = memo(function GroupListItem({
   useEffect(() => { if (selected && !wasSelected.current) setThreadsOpen(true); wasSelected.current = selected; }, [selected]);
   const hasThreadList = !feed && ((visibleTasks?.length ?? 1) > 1 || Boolean(query));
   const expanded = !group.dm && threadsOpen && density !== "icons" && hasThreadList;
-  // LexeBot: changed from OpenMausBot. Developer mode uses Simple mode's clean group row and rail geometry.
+  // LexeBot: changed from the original. Developer mode uses Simple mode's clean group row and rail geometry.
   const simpleRow = density === "comfortable";
   const railTile = density === "icons";
   const roomBusy = Boolean(group.busyBotId) || Boolean(group.working);
@@ -705,7 +705,7 @@ export const BotListItem = memo(function BotListItem(props: BotRowProps) {
   const iconOnly = density === "icons";
   const expanded = showThreads && !iconOnly && threadsOpen && hasThreadList;
   useEffect(() => { if (iconOnly) setRenaming(false); }, [iconOnly]);
-  // LexeBot: changed from OpenMausBot. Developer mode uses Simple mode's clean bot row design while unfolding the full thread/folder list from the right-side chevron.
+  // LexeBot: changed from the original. Developer mode uses Simple mode's clean bot row design while unfolding the full thread/folder list from the right-side chevron.
   const simpleRow = density === "comfortable";
   const simpleThreads = !advanced && simpleRow;
   const fillOnLabel = useFillOnLabel(bot, props.drafting) && simpleThreads;
@@ -963,7 +963,7 @@ export const Sidebar = memo(function Sidebar({ open, onClose, collapseToIcons = 
   const [query, setQuery] = useState("");
   const storedDensity = useSidebarDensity();
   const density = collapseToIcons ? "icons" : storedDensity;
-  // LexeBot: changed from OpenMausBot. Developer mode uses Simple mode's clean sidebar shell, tiles, and footer while keeping every developer feature.
+  // LexeBot: changed from the original. Developer mode uses Simple mode's clean sidebar shell, tiles, and footer while keeping every developer feature.
   const simple = density !== "icons";
   const simpleDesk = simple && !phone;
   const rail = density === "icons";

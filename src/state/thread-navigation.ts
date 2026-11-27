@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { closeAppFeedbackPage } from "@/lib/app-feedback-nav";
 import { closeBotSheetsPage } from "@/lib/bot-sheet-nav";
 import { notificationTrayPinned } from "@/lib/notification-preferences";

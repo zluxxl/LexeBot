@@ -92,7 +92,7 @@ function render(props?: Props) {
   function Capture() {
     fixture.index = 0;
     const element = CallButton({ bot: pepper, placement: "composer" }) as ReactElement<Props>;
-    // LexeBot: changed from OpenMausBot. A bot that can take a Live call starts it at once instead of the help, so
+    // LexeBot: changed from the original. A bot that can take a Live call starts it at once instead of the help, so
     // the voice set-up is reached from a button that can only take turns.
     tree = CallTargetButton(props ?? (fixture.liveButton ? element.props : { ...element.props, liveCapable: false }));
     fixture.own = fixture.index;

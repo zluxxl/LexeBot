@@ -1,7 +1,7 @@
 import { productName } from "@/lib/brand";
 import { en, loadLocalePack, localeChoices, localePacks, locales, type LocaleKey, type LocalePack } from "@/locales";
 
-// LexeBot: changed from OpenMausBot. LexeBot is a German app: a language it has no pack for is shown in German.
+// LexeBot: changed from the original. LexeBot is a German app: a language it has no pack for is shown in German.
 const HOME_LOCALE = "de";
 
 export function resolveLocale(tag: string | undefined, available: ReadonlySet<string>): string {

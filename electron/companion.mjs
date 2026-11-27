@@ -193,7 +193,7 @@ export function stopCompanion() {
 async function start({ resourcesPath, harnessPort, mutationToken, hostedUrl = null, secretPublicKey = null, log }) {
   if (proc) return companionState();
   lastError = null;
-  // LexeBot: changed from OpenMausBot. Security: the companion listens on every network address, so it never starts.
+  // LexeBot: changed from the original. Security: the companion listens on every network address, so it never starts.
   if (LOCAL_ONLY) {
     lastError = "The phone link is switched off: this app runs only on this computer.";
     return companionState();

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Renames the upstream product to LexeBot across the tracked tree, the same way every time, so a newer upstream version
 // can be renamed with one run before it is compared or merged:
@@ -30,8 +30,8 @@ const SKIP = [
 /** Text that keeps the upstream spelling: masked before the rename, restored after. */
 const KEEP = [
   // this fork's own change notices, which name the project the code came from
-  /changed from OpenMausBot/g,
-  /not part of OpenMausBot/g,
+  /changed from the original/g,
+  /new in LexeBot/g,
   // the upstream company's own name, and German for the computer mouse
   /Supa[Mm]aus/g,
   /Maus- oder Tastatur/g,

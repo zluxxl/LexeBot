@@ -1513,7 +1513,7 @@ export function ComputerPanel({
             {errorText}
           </div>
         )}
-        {/* LexeBot: changed from OpenMausBot. The Boat key is not offered (key-catalog.ts keyHidden). */}
+        {/* LexeBot: changed from the original. The Boat key is not offered (key-catalog.ts keyHidden). */}
         {!keyHidden("box", null) && (boatKeyShown || (phase === "unconfigured" && cloudView.action?.id === "add-boat-key")) && (
           <div data-boat-key className="mt-3 rounded-xl bg-card py-1.5">
             <KeyRow id="box" via="computer_panel"

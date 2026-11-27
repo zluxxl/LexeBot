@@ -35,7 +35,7 @@ function servedOrigin(name: string, value: unknown): string | null {
 /** Fails closed: anything malformed is no share at all, and an address must be Tailscale's. `standIn` is a test rig's own
  * address playing a tailnet one, where CI has no Tailscale. */
 export function readTailnetShare(input: unknown, standIn = process.env.OMB_TEST_TAILNET_STAND_IN): TailnetShareConfig | null {
-  // LexeBot: changed from OpenMausBot. Security: this server is never shared on a tailnet.
+  // LexeBot: changed from the original. Security: this server is never shared on a tailnet.
   if (LOCAL_ONLY) return null;
   if (!input || typeof input !== "object") return null;
   const raw = input as Record<string, unknown>;

@@ -7,7 +7,7 @@ export function shortcutLabel(id: string): string | undefined {
 }
 
 export function ShortcutHint({ id }: { id: string }) {
-  // LexeBot: changed from OpenMausBot. A phone has no keyboard shortcuts to show.
+  // LexeBot: changed from the original. A phone has no keyboard shortcuts to show.
   const phone = useMediaQuery(PHONE_LAYOUT, false);
   const label = phone ? "" : shortcutLabel(id);
   if (!label) return null;

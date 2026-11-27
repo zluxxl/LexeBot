@@ -237,7 +237,7 @@ function buildStar(w: number, h: number, points: number, inner: number): string 
 
 /** Ten outlines, in the order the catalog persists them. `cursor` is the default, so it leads. */
 export const BODY_DEFS: BodyDef[] = [
-  // LexeBot: changed from OpenMausBot. The original's cursor mascot is not shipped; a round outline holds its place in this list.
+  // LexeBot: changed from the original. The original's cursor mascot is not shipped; a round outline holds its place in this list.
   { id: "cursor", name: "Cursor", d: buildEllipse(512, 512), viewBox: [0, 0, 512, 512] },
   // The wobble reaches 4.2 units past the 200x200 stage, so its box is padded:
   // a 200x200 viewBox would let the scanline pass shave the top lobe flat.

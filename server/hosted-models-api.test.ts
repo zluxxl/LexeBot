@@ -187,7 +187,7 @@ afterAll(async () => {
   if (layer) await removeTempDir(layer);
 });
 
-// LexeBot: changed from OpenMausBot. The enterprise layer these cases load is not part of this repository; they run only where that folder exists.
+// LexeBot: changed from the original. The enterprise layer these cases load is not part of this repository; they run only where that folder exists.
 describe.skipIf(!existsSync(join(ROOT, "enterprise/server/workspace-access.ts")))("hosted model policy in the full runtime", () => {
   it("advertises only assignments and reconciles saved choices without changing conversation history", async () => {
     await expectCatalog(INITIAL);

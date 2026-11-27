@@ -951,7 +951,7 @@ export class Store {
     return group;
   }
 
-  // LexeBot: changed from OpenMausBot. `parallelLane` makes the thread one member's own thread for lines that named
+  // LexeBot: changed from the original. `parallelLane` makes the thread one member's own thread for lines that named
   // several bots (room-parallel-mentions.ts).
   createGroupTask(groupId: string, title?: string, activate = true, parallelLane?: GroupTaskRecord["parallelLane"]): GroupTaskRecord | null {
     const group = this.group(groupId);

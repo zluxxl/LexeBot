@@ -454,7 +454,7 @@ export function PluginsPanel() {
   const tileActions = useTileActions({
     connect: (slug, alias, replacing) => void connect(slug, alias, replacing),
     openUrl: (url) => { setError(null); void openConnectUrl(url).catch((e) => setError(e.message)); },
-    // LexeBot: changed from OpenMausBot. Connect is one click: the account gets its name from the app ("Gmail", then
+    // LexeBot: changed from the original. Connect is one click: the account gets its name from the app ("Gmail", then
     // "Gmail 2"), not from a field the person has to fill in first.
     toggleAlias: (slug) => {
       const label = allCards.find((card) => card.slug === slug)?.label ?? slug;

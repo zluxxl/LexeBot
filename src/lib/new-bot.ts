@@ -50,7 +50,7 @@ export function announceNewBot(dispatch: (action: Action) => void, bot: Bot, war
 }
 
 /** What the person picks before a new bot is made. */
-// LexeBot: changed from OpenMausBot. New bot asks for name, figure and colour everywhere, not only on a team.
+// LexeBot: changed from the original. New bot asks for name, figure and colour everywhere, not only on a team.
 export interface NewBotChoice { name: string; color: LexeColor; mascotBody: BotBodyId }
 
 let nameAsker: (() => Promise<NewBotChoice | null>) | null = null;

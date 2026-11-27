@@ -7,8 +7,6 @@ what you tried.
 
 - For anything bigger than a fix, open an issue first and agree on the approach.
 - One concern per pull request.
-- LexeBot is a modified copy of [OpenMausBot](https://github.com/milind-soni/OpenMausBot). A bug that is also in
-  the original is best fixed there; a fix that only makes sense for this fork belongs here.
 
 ## Setup
 
@@ -41,8 +39,8 @@ describes how to start an isolated instance with a scripted fake agent.
 
 ## House rules
 
-- Mark what you change: a changed file from the original gets a `LexeBot: changed from OpenMausBot` comment at the
-  change, a new file starts with `LexeBot: this file is new, not part of OpenMausBot.` This keeps the fork
+- Mark what you change: a changed file from the original gets a `LexeBot: changed from the original` comment at the
+  change, a new file starts with `LexeBot: this file is new.` This keeps the fork
   comparable with the original and keeps the license notice honest.
 - Texts people read go into `src/locales/en.json` and `src/locales/de.json`, then
   `node scripts/generate-locale.mjs --record-hashes`.
@@ -54,5 +52,5 @@ describes how to start an isolated instance with a scripted fake agent.
 
 ## License
 
-Contributions are made under the Apache License 2.0, see [LICENSING.md](LICENSING.md). No sign-off and no
+Contributions are made under the Apache License 2.0, see [LICENSE](LICENSE). No sign-off and no
 contributor agreement is needed. Submit only code you wrote or have the right to contribute.

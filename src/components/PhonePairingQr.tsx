@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useEffect, useState } from "react";
 import { Check, Lock, Minus } from "lucide-react";
 import { QRCodeSVG } from "qrcode.react";

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: zero-dependency navigation store for the dedicated "Bugs & Änderungen" full-page view,
 // safe to import from state/thread-navigation without cycles.
 import { useSyncExternalStore } from "react";

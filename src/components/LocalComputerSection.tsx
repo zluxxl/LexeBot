@@ -1191,7 +1191,7 @@ export function LocalComputerSection({ privateOnly = false }: { privateOnly?: bo
   return (
     <>
       <p role="status" aria-live="polite" aria-atomic="true" className="sr-only">{announcement}</p>
-      {/* LexeBot: changed from OpenMausBot. The Boat cloud card only where a Boat key is already saved; the key is no longer offered. */}
+      {/* LexeBot: changed from the original. The Boat cloud card only where a Boat key is already saved; the key is no longer offered. */}
       {!privateOnly && <>{cloudConfigured === true && <CloudComputersCard
         instances={cloudInventory}
         configured={cloudConfigured}

@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useEffect, useState } from "react";
 
 import { openExternalLink } from "@/lib/app-links";

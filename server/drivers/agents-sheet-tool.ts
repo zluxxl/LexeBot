@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // The built-in `bot_sheet` tool on the agents MCP server: lets every bot read and maintain its
 // personal Notion-style sheet (open/important items + free Markdown notes) visible beside the chat.

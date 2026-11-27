@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: a server with its own speech recognition (config.tts.hearsHere) needs no key to listen.
 import { describe, expect, it } from "vitest";
 import type { ConfigStatus } from "@/state/store";

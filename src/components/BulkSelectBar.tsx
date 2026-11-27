@@ -192,7 +192,7 @@ export function ThreadListFooter({ bulk, rows, selected, total, canShowAll, canS
     return <BulkSelectBar rows={rows} selected={selected} maxDeletable={maxDeletable} freshConversation={freshConversation} onChange={bulk.setSelected} onDelete={onDelete} onRetitle={onRetitle} />;
   }
   if (!canShowAll && !onShowFewer && !canSelect) return null;
-  // LexeBot: changed from OpenMausBot — keep thread list footer controls visually quieter than thread rows.
+  // LexeBot: changed from the original — keep thread list footer controls visually quieter than thread rows.
   const link = "inline-flex h-6 items-center text-[11px] leading-4 text-ink-tertiary/80 hover:text-ink";
   return <div className="flex items-center justify-between pl-7 pr-2">
     {canShowAll ? <button type="button" onClick={onShowAll} className={link}>{t("task.showAll", { count: total })}</button>

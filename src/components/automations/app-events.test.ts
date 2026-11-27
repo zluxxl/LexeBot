@@ -67,7 +67,7 @@ beforeEach(() => {
 afterEach(() => { root?.unmount(); root = null; document.body.innerHTML = ""; });
 
 describe("app events, set up by the person", () => {
-  // LexeBot: changed from OpenMausBot. App events reach an app only through the original makers' service, so the choice is gone.
+  // LexeBot: changed from the original. App events reach an app only through the original makers' service, so the choice is gone.
   it("does not offer \"When something happens in an app\" under Set it up yourself", () => {
     const onSetUpYourself = vi.fn();
     const container = mount(createElement(NewAutomation, { onClose: vi.fn(), onSetUpYourself }));

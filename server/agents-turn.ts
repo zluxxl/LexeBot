@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The agents server on one turn of a conversation. Providers cache a prompt from its start, tool definitions first, so a
 // tool that came or went between two turns of one conversation would re-bill the whole conversation at the uncached
 // price: what the server lists comes from the conversation alone, and a turn that may not use a listed tool is told why

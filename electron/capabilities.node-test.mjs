@@ -12,7 +12,7 @@ test("a remote server's page is told this computer offers no screen, voice or lo
   assert.equal(local.screenPreview.available, true);
   assert.equal(remote.remote, true);
   assert.deepEqual(remote.screenPreview, { available: false, interaction: "none", reasonCode: "remote-server" });
-  // LexeBot: changed from OpenMausBot. Dictation records in the page and the page's server writes it down.
+  // LexeBot: changed from the original. Dictation records in the page and the page's server writes it down.
   assert.deepEqual(remote.dictation, { available: true, engine: "fish-audio", onDevice: false });
   assert.equal(remote.localComputer.available, false);
   assert.equal(remote.localComputer.enabled, false);

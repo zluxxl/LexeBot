@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Simple mode's composer: one pill with a round + (attach, Work until done or Finish together, Teach a task), a chip for a
 // mode only while this conversation turns it on, and one round button in the bot's tone that calls, sends or stops.
 import { createElement } from "react";

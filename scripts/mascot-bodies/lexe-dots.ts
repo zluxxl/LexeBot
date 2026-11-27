@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // LexeBot's own bot figures, the Dots: ten soft glass shapes, each one closed outline in a 200 x 200 box, written with
 // `M`, `C` and `Z` only like every catalog outline. `shine` is the one short reflex the glass carries, inside the outline.

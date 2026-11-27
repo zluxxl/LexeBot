@@ -7,7 +7,7 @@
 //   UDS/pipe            one Electron-owned sidecar generation, never TCP
 import { createServer } from "node:http";
 
-// LexeBot: changed from OpenMausBot. Security: this sidecar listens on every network address, so this build never runs it.
+// LexeBot: changed from the original. Security: this sidecar listens on every network address, so this build never runs it.
 const refuseToRun: () => void = () => {
   console.error("The phone companion is switched off: this app runs only on this computer.");
   process.exit(1);

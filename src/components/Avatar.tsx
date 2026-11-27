@@ -67,7 +67,7 @@ const GLASS_EYES = "#16171C";
 const gradientFor = (color: LexeColor, custom?: string): [string, string, string] => {
   if (!custom && color === "chrome") return CHROME_GRADIENT;
   const fill = custom ?? LEXE_COLORS[color] ?? LEXE_COLORS.green;
-  // LexeBot: changed from OpenMausBot. The figures are glass: pale where the light enters, never dark at the foot.
+  // LexeBot: changed from the original. The figures are glass: pale where the light enters, never dark at the foot.
   return [mix(fill, "#ffffff", 0.5), mix(fill, "#ffffff", 0.06), mix(fill, "#000000", 0.2)];
 };
 
@@ -212,7 +212,7 @@ function GradientAvatarComponent(
     return () => clearTimeout(timer);
   }, [motion, motionKey, animated]);
 
-  // LexeBot: changed from OpenMausBot. Darstellung → Bewegung can still the figures and stop them following the pointer.
+  // LexeBot: changed from the original. Darstellung → Bewegung can still the figures and stop them following the pointer.
   const figureMotion = useFigureMotion();
   const live = figureMotion.animate && (animated ?? (ACTIVE_STATES.has(state) || motionState !== null));
   return (

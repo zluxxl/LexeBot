@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Bring newer chats: adds to this server what a copy of another computer's workspace has and it lacks, a whole
 // conversation or the messages (by id) of one both have. Invariant: nothing here deletes a row, writes a bot's settings,
 // a room's setup, a routine, a memory or a credential, or changes a message this server already has, except the parentId

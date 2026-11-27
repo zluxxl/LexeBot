@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // One bot's own settings, as its Settings panel edits them: each change applies with Undo on a card naming the bot and the
 // exact effect, written through PATCH /api/bots/:id so that route's checks still run.
 import { z } from "zod";

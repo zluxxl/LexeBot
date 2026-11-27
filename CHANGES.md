@@ -1,18 +1,17 @@
-# Changes from OpenMausBot
+# Changes
 
-LexeBot is a modified version of OpenMausBot (https://github.com/milind-soni/OpenMausBot), compared here with
-OpenMausBot 0.1.180 (commit 134cc5f) after the automatic rename by `scripts/lexebot-rename.mjs`.
+LexeBot is built on an earlier work, which NOTICE names. This list compares LexeBot with that work after the
+automatic rename by `scripts/lexebot-rename.mjs`.
 
-Code files that were changed carry the note `LexeBot: changed from OpenMausBot`, and code files that are new carry
-`LexeBot: this file is new, not part of OpenMausBot`. The files below were changed or added too, but their format
-has no place for such a note (data, documents, pictures), so they are named here instead.
+Code files that were changed carry the note `LexeBot: changed from the original`, and code files that are new carry
+`LexeBot: this file is new`. The files below were changed or added too, but their format has no place for such a
+note (data, documents, pictures), so they are named here instead.
 
 ## Changed
 
 - `packages/phone-protocol/src/mascot-bodies.ts` (written by `pnpm gen:bodies`)
 - `CODE_OF_CONDUCT.md`
 - `CONTRIBUTING.md`
-- `LICENSING.md`
 - `README.md`
 - `SECURITY.md`
 - `build/entitlements.mac.plist`

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // A chat's head on a phone: the bot (tap for its profile), what it is doing now or its active model, and the ⋯ menu.
 // The back arrow to the bot list sits left of it (App.tsx); calls start from the composer's button.
 import { useMemo, type ReactNode } from "react";

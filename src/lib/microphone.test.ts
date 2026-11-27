@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // @vitest-environment happy-dom
 import { beforeEach, describe, expect, it } from "vitest";
 import { isController, listMicrophones, microphoneChoice, openMicrophone, setMicrophoneChoice, type MicrophoneDevices } from "./microphone";

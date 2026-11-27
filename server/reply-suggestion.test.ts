@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 import { describe, expect, it, vi } from "vitest";
 
 import { createJobSlots } from "./job-slots.ts";

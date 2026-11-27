@@ -2,7 +2,7 @@
 // because the packaged app ships no node_modules.
 import { app, clipboard, ipcMain } from "electron";
 
-/** LexeBot: changed from OpenMausBot. Where this build looks for updates: nowhere. Upstream's feed is never used. Whoever
+/** LexeBot: changed from the original. Where this build looks for updates: nowhere. Upstream's feed is never used. Whoever
  * ships installers of their own names their https folder here (latest.yml and the installer in it) and puts the same
  * address under `publish` in electron-builder.yml. */
 export const OWN_UPDATE_FEED = null;
@@ -196,7 +196,7 @@ export function attachUpdaterWindow(mainWindow) {
 
 /** `signals` (quietSignals): what tells a quiet moment; without them a downloaded update installs only on Restart or quit. */
 export function startUpdater(signals = null) {
-  // LexeBot: changed from OpenMausBot. Security: this build never asks upstream for updates, only its own feed, and it has none.
+  // LexeBot: changed from the original. Security: this build never asks upstream for updates, only its own feed, and it has none.
   if (!app.isPackaged || !OWN_UPDATE_FEED) {
     updaterCoordinator = null;
     setState({ status: "idle" });

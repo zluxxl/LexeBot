@@ -12,7 +12,7 @@ import { fileURLToPath } from "node:url"
 
 import { MOUTH_STROKE } from "../src/components/cursor-face-data.ts"
 import type { BodyDef } from "./mascot-bodies/builders.ts"
-// LexeBot: changed from OpenMausBot. The catalog is LexeBot's own figures, drawn as glass.
+// LexeBot: changed from the original. The catalog is LexeBot's own figures, drawn as glass.
 import { DOT_DEFS, type DotDef } from "./mascot-bodies/lexe-dots.ts"
 import { applyFit, boundsOf, fitTransform, flatten } from "./mascot-bodies/geometry.ts"
 import { maskFromPolylines } from "./mascot-bodies/raster.ts"

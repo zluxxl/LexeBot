@@ -149,7 +149,7 @@ async function scenario(test: (f: any) => Promise<void>, options: { fake?: Recor
 
 const nothingLive = (f: any) => f.db().assignments.filter((row: any) => !["completed", "failed", "cancelled"].includes(row.status));
 
-// LexeBot: changed from OpenMausBot. Here a line that names several bots is worked on by all of them at once, each in a
+// LexeBot: changed from the original. Here a line that names several bots is worked on by all of them at once, each in a
 // thread of its own (room-parallel-mentions.ts); R1 and the second R8 below describe the round the switch gives back.
 it("R1 with parallel mentions off, runs each responder of a person's room message as a root in the room thread", () => scenario(async (f) => {
   expect((await f.api("PATCH", "/api/config", { features: { parallelMentions: false } })).status).toBe(200);

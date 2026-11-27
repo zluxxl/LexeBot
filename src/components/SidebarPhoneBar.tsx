@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { Bug, FolderOpen, Hamburger, LayoutGrid, Puzzle, Rocket, Search, UsersRound, X, Zap } from "lucide-react";
 
 import { openAppFeedbackPage, useAppFeedbackCounts, useAppFeedbackPage } from "@/lib/app-feedback";

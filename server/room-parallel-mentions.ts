@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // One line of a person that @-names several bots of a room is worked on by all of them at the same time. A room thread
 // has one speaker at a time, and much of the host relies on that (who a reply belongs to, the engine's session, Stop), so

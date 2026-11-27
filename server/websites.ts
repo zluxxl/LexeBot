@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: persistent Website Hub store (`DATA_DIR/websites.json`) plus sandboxed preview serving
 // for HTML files and web project folders built by bots in their workspaces.
 import { randomBytes, randomUUID } from "node:crypto";

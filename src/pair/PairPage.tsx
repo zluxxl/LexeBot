@@ -100,7 +100,7 @@ export function PairPage({ initialCode, initialEmail = null, reason }: { initial
   useEffect(() => {
     if (!opening || !initialCode) return;
     let active = true;
-    // LexeBot: changed from OpenMausBot. No name from this page here: the server then uses the name the link was made
+    // LexeBot: changed from the original. No name from this page here: the server then uses the name the link was made
     // with, which is the computer's own name when the app asked for the link, and this browser's name when it has none.
     void pairWithCode({ code: initialCode, label: "", attemptId }).then((result) => {
       if (!active) return;

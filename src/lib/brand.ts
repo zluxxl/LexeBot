@@ -30,7 +30,7 @@ export function productName(): string {
   return current.source === "file" ? current.brand.name : PRODUCT_NAME;
 }
 
-// LexeBot: changed from OpenMausBot. This is the owner's own app: nothing of upstream's plans, Cloud or accounts is offered.
+// LexeBot: changed from the original. This is the owner's own app: nothing of upstream's plans, Cloud or accounts is offered.
 const OWN_BUILD = true;
 
 export function brandStatus(): BrandStatus {

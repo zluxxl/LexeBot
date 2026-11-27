@@ -134,7 +134,7 @@ describe("desktop capabilities", () => {
     ["linux", { available: true, engine: "fish-audio", onDevice: false }],
   ])("listens on %s, but not from a server's page", (platform, dictation) => {
     expect(desktopCapabilities({ platform, env: { DISPLAY: ":0" } }).dictation).toEqual(dictation);
-    // LexeBot: changed from OpenMausBot. Dictation records in the page and the page's server writes it down.
+    // LexeBot: changed from the original. Dictation records in the page and the page's server writes it down.
     expect(desktopCapabilities({ platform, remote: true }).dictation).toEqual({ available: true, engine: "fish-audio", onDevice: false });
   });
 

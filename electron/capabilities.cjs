@@ -155,7 +155,7 @@ function desktopCapabilities({
     screenPreview.reasonCode =
       hostPlatform === "linux" ? "headless-session" : "unsupported-platform";
   }
-  // LexeBot: changed from OpenMausBot. Speech goes through OpenAI alone: the page records and the server asks OpenAI.
+  // LexeBot: changed from the original. Speech goes through OpenAI alone: the page records and the server asks OpenAI.
   // "fish-audio" is the engine's internal name for "the page records".
   const dictation = { available: true, engine: "fish-audio", onDevice: false };
   if (!dictation.available) dictation.reasonCode = "unsupported-platform";
@@ -210,7 +210,7 @@ function desktopCapabilities({
   if (remote) {
     const unavailable = { reasonCode: "remote-server" };
     Object.assign(screenPreview, { available: false, interaction: "none" }, unavailable);
-    // LexeBot: changed from OpenMausBot. Dictation records in the page and the page's own server writes it down, so
+    // LexeBot: changed from the original. Dictation records in the page and the page's own server writes it down, so
     // it works on a server's page as it does on this computer's.
     Object.assign(dictation, { available: true, engine: "fish-audio", onDevice: false });
     Object.assign(localComputer, {

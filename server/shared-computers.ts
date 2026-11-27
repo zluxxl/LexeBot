@@ -57,7 +57,7 @@ const OLD_MAX_COMMAND_SECONDS = 240;
 const MCP_DEADLINE_MS = { mcp_tools: 145_000, mcp_call: 315_000 } as const;
 /** How long an MCP call waits behind the computer's current action, since an engine calls its tools side by side. */
 const MCP_QUEUE_MS = 30_000;
-/** LexeBot: changed from OpenMausBot, where any other action failed at once while the computer was doing something. A
+/** LexeBot: changed from the original, where any other action failed at once while the computer was doing something. A
  * computer does one thing at a time, and several bots of one person now use it side by side (a room where each named
  * bot answers at once): the next action waits its turn for up to this long instead of being refused. */
 export const ACTION_QUEUE_MS = 240_000;

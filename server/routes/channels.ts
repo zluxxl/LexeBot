@@ -686,7 +686,7 @@ export function createChannelRoutes(deps: ChannelRouteDeps): RouteHandler {
         }
         const activeOperations = [...(groupTurnOperations.get(group.id) ?? [])]
           .filter((operation) => !operation.cancelled);
-        // LexeBot: changed from OpenMausBot. The bots a line named work in threads of their own beside the one it was
+        // LexeBot: changed from the original. The bots a line named work in threads of their own beside the one it was
         // written in (room-parallel-mentions.ts). Stop in that thread stops them too and takes back the copies that still
         // wait their turn; a Stop that names no thread does so for every thread of the room. Only the thread Stop was
         // pressed in can refuse it: a bot's own thread the person may not stop is left to its work.

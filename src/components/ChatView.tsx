@@ -942,7 +942,7 @@ export const ChatView = memo(function ChatView({ bot: profile, inForkPanel = fal
           phoneHead ? "py-1.5 pl-12 pr-2" : simpleHead ? "px-5 pt-2.5 pb-2.5 max-md:pl-14 max-md:pr-3" : "px-5 py-3 pl-11 md:pl-5 max-md:pl-14 max-md:pr-3",
         )}
       >
-        {/* LexeBot: changed from OpenMausBot. A phone gets one slim row: who, what they are doing, and the menu. */}
+        {/* LexeBot: changed from the original. A phone gets one slim row: who, what they are doing, and the menu. */}
         {phoneHead ? <PhoneChatHead bot={bot} messages={messages} onProfile={() => dispatch({ type: "toggleSettings", open: !state.settingsOpen })}
           menu={phoneMenu ? <ChatMoreMenu bot={bot} phoneHeader /> : <ChatHeaderMenu key={`menu:${bot.threadId}`} bot={bot} />} /> : <>
         <div data-chathead-row className={cn("flex items-center justify-between", phone ? "gap-2" : "@max-[30rem]/chathead:flex-wrap @max-[30rem]/chathead:gap-y-1 @min-[30rem]/chathead:grid @min-[30rem]/chathead:grid-cols-[minmax(0,1fr)_minmax(0,auto)_minmax(max-content,1fr)]")}>{advanced && !inForkPanel && <ChatActivityControls key={bot.threadId} activity={activity} botId={bot.id} style={headerNoDragStyle} />}

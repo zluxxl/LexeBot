@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import type { CSSProperties } from "react";
 import { ArrowUp, ChevronUp, Clock, CornerDownRight, RotateCcw } from "lucide-react";
 

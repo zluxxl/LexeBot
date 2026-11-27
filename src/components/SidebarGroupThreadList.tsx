@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { useMemo, useRef, useState } from "react";
 import { useStore, type Group } from "@/state/store";
 import { activeLocale, t } from "@/lib/i18n";

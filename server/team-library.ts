@@ -160,7 +160,7 @@ async function fetchText(url: string, maxBytes: number, fetcher: Fetcher): Promi
 }
 
 export async function fetchTeamCatalog(fetcher: Fetcher = fetch): Promise<TeamCatalog> {
-  // LexeBot: changed from OpenMausBot. Security: the catalog lives in upstream's repository, which this build never reads.
+  // LexeBot: changed from the original. Security: the catalog lives in upstream's repository, which this build never reads.
   if (LOCAL_ONLY) throw new LocalOnlyError("The community team library");
   return parseTeamCatalog(await fetchJson(TEAM_LIBRARY_CATALOG_URL, MAX_CATALOG_BYTES, fetcher));
 }

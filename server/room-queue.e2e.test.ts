@@ -66,7 +66,7 @@ it("with parallel room jobs off, tells the requester and the room that three sam
   }
 }, 90_000);
 
-// LexeBot: changed from OpenMausBot. Here a line that names several bots is worked on by all at once
+// LexeBot: changed from the original. Here a line that names several bots is worked on by all at once
 // (room-parallel-mentions.ts); the round this shows is what the switch gives back.
 it("with parallel mentions off, shows a round of @mentioned members waiting on the one replying", async () => {
   const session = await launchVerificationServer(process.env, undefined, undefined, undefined, undefined, { scripted: true });

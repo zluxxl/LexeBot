@@ -130,7 +130,7 @@ function settingsError(error: z.ZodError): Error {
 
 export type NewBotApproval = "ask" | "auto" | "full";
 
-// LexeBot: changed from OpenMausBot. A new bot works on its own from its first message: it starts at Full access unless
+// LexeBot: changed from the original. A new bot works on its own from its first message: it starts at Full access unless
 // the person saved another level under "Standard für neue Bots". Upstream starts a bot at Ask.
 export const LEXE_NEW_BOT_APPROVAL: NewBotApproval = "full";
 

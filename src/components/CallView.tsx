@@ -127,7 +127,7 @@ export function CallTargetButton({
   const turnsHere = !capabilitiesReady || listensHere(capabilities, state.config);
   const mode = effectiveCallMode(useCallMode(), { turnsHere, canLive });
   const turnsReady = capabilitiesReady && supported && voiceReady;
-  // LexeBot: changed from OpenMausBot. One click always calls: while a turns call is not ready here (no voice picked,
+  // LexeBot: changed from the original. One click always calls: while a turns call is not ready here (no voice picked,
   // no listening), the button starts the Live call straight away instead of explaining what is missing.
   const turnsFallBackToLive = canLive && capabilitiesReady && !turnsReady;
   const liveMode = canLive && (mode === "live" || turnsFallBackToLive);

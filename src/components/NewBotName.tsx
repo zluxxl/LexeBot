@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot. New bot always asks first: the bot's name, figure and colour, then makes it.
+// LexeBot: changed from the original. New bot always asks first: the bot's name, figure and colour, then makes it.
 import { useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Shuffle } from "lucide-react";

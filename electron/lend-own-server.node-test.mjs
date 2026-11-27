@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // A server of the person's own (this desktop paired there as its admin) gets this computer once the person allows it, with
 // no maintainer flag: the popup after pairing and Settings' switch (server-lending.mjs), what is lent, Not now, Stop,
 // Pause, a new pairing, and the pairings that never count as their own.

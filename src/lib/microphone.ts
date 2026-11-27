@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Which microphone dictation and calls listen through. A browser hands out the system's default input, and on a PC
 // with a game controller attached that default is often the controller's headset jack, with nothing plugged in. So a

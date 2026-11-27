@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // Access tokens stay in the request header only, never in the JSON result.
 import { execFile } from "node:child_process";
 import { createHash } from "node:crypto";

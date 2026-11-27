@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { createHash } from "node:crypto";
 
 import type { SessionRecord } from "./sessions.ts";

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Quick per-bot Notion-style focus sheet rendered beside the chat, with a 1-click jump
 // to the full dedicated "Notizblätter" page (`openBotSheetsPage(bot.id)`).

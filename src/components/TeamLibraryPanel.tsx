@@ -17,7 +17,7 @@ import { ReadyBotGallery } from "./ReadyBotGallery";
 import { OrgLibraryTab } from "./TeamLibraryPanelOrg";
 import { TemplateDetailsBody } from "./TemplateCard";
 
-// LexeBot: changed from OpenMausBot. The community templates live in upstream's repository, which this app does not
+// LexeBot: changed from the original. The community templates live in upstream's repository, which this app does not
 // reach; the ready-made bots above them ship with the app and stay.
 const COMMUNITY_LIBRARY: boolean = false;
 

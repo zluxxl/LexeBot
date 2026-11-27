@@ -138,7 +138,7 @@ export function SidebarSectionHeader({
     );
   }
 
-  // LexeBot: changed from OpenMausBot — keep section header chrome calm at rest and reveal on hover/focus/touch.
+  // LexeBot: changed from the original — keep section header chrome calm at rest and reveal on hover/focus/touch.
   return (
     <div className={cn("group/section flex items-center gap-1 rounded-md px-2 pb-1", dropMark)} data-section={name} data-section-drop={dropInto ? "" : undefined} tabIndex={onContextMenu ? -1 : undefined} onContextMenu={naming ? undefined : onContextMenu}>
       {naming ? <SectionNameField {...naming} /> : onToggle ? (

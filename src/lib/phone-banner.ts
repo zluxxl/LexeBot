@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: lightweight in-app event channel for mobile finish-summary banners.
 import type { NotificationLogEntry } from "../../shared/notification";
 import { finishedNotificationsEnabled } from "./notification-preferences";

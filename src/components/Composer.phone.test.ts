@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The phone composer: a round + beside one pill, in Simple and Advanced mode. The buttons Advanced shows in a row
 // (attach, approval level, where the bot works, Finish together) are entries of that +, and the call button is inverse.
 import { createElement } from "react";

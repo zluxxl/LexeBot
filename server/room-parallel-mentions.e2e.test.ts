@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // The fake Claude CLI in `slow` mode holds every reply until the gate file exists, so "both still working" is a state the
 // test controls. What a bot is told, a restart in the middle and replies that name other bots are in the scripted tests
 // (the P series in room-roots.e2e.test.ts).

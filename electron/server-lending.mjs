@@ -143,7 +143,7 @@ export function installServerLending({ ipcMain, guard, sharing, dialogs, validat
     if (on === true) wishes.set(host, { at: now(), full: full === true });
     return true;
   });
-  // LexeBot: changed from OpenMausBot. What the wish lends, or null without one. The sign-in screen's "my bots may use
+  // LexeBot: changed from the original. What the wish lends, or null without one. The sign-in screen's "my bots may use
   // this computer fully" box adds the terminal to the screen: the server is the person's own, and they ticked it there.
   const wished = env => {
     const host = hostOf(env.origin), wish = wishes.get(host);

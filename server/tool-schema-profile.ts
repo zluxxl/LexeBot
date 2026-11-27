@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // A provider's limits on one tool's parameters schema. Fitting keeps the schema the model reads under them; the server
 // still validates every call against its own full schema.
 type Json = Record<string, unknown>;

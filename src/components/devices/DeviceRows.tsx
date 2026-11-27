@@ -42,7 +42,7 @@ function LendChips({ device }: { device: Device }) {
     {chip(lends.screen, t("lexeDevices.screen"))}{chip(lends.terminal, t("lexeDevices.commands"))}{chip(lends.terminal || lends.folders > 0, t("lexeDevices.files"))}
   </span>;
 }
-/** LexeBot: changed from OpenMausBot. Says when a lent computer allows everything; what it lends is chosen on that computer. */
+/** LexeBot: changed from the original. Says when a lent computer allows everything; what it lends is chosen on that computer. */
 function AllowEverything({ device }: { device: Device }) {
   const lends = device.lends!;
   return lends.screen && lends.terminal ? <span data-device-all="" className="relative z-10 shrink-0 text-[12.5px] font-medium text-success">{t("lexeDevices.allAllowed")}</span> : null;

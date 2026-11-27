@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: typed bridge to the native Android notification & background listener layer (android/…/MainActivity.java).
 export interface AndroidNotificationPayload {
   id?: string;

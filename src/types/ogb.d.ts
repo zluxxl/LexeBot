@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The narrow bridge the Electron preload exposes. Absent in the browser.
 
 declare global {

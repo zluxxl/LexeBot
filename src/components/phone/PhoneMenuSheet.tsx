@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // On a phone every popover menu (SidebarPopoverMenu) opens as a sheet from the bottom instead: rows big enough for a
 // thumb, its submenus as a second page with a way back, and a tap on the dimmed page closes it.
 import { forwardRef, useEffect, useState } from "react";

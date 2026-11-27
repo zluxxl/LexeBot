@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // A sheet of LexeBot's own figures, drawn by the app's real figure component: /lexe-dots-preview.html?skin=daylight
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";

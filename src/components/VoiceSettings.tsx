@@ -25,7 +25,7 @@ import { Select } from "./Select";
 import { Switch } from "./SettingsPrimitives";
 import { KeysLink } from "./keys/KeysLink";
 
-// LexeBot: changed from OpenMausBot. Replies are read aloud by OpenAI alone, so there is no engine to choose.
+// LexeBot: changed from the original. Replies are read aloud by OpenAI alone, so there is no engine to choose.
 const ENGINE_CHOICE: boolean = false;
 
 const FISH_MODELS = [

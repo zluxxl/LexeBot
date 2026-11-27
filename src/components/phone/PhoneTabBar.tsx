@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // The phone's bottom bar: Bots, Inbox (with what waits on the person), Team and Settings.
 import { Inbox, MessageCircle, Settings, UsersRound } from "lucide-react";
 import type { ReactNode } from "react";

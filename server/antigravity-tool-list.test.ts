@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: the agy CLI hands its model the MCP tools of all a session's servers only up to about 60,000 bytes and leaves
 // out the largest past that, where they are neither listed nor callable. A bot on Gemini lost the three tools every
 // connected app but Gmail is reached through (it said GitHub was not connected), coordinate_bots and trigger. Each

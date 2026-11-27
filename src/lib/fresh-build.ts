@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // The phone app (and any tab) can sit in the background for hours and keep the page it loaded first. When the person
 // comes back to it, this asks the server for its page once more and, if a newer build went out meanwhile, reloads, so
 // a server update reaches the phone without the app having to be closed by hand. It never reloads during a call.

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 //
 // Public REST routes (`/api/bots/:botId/sheet`, `/api/bots/:botId/sheet/action`) and the internal
 // bot-tool route (`/api/internal/bot-sheet`) for each bot's Notion-style focus sheet.

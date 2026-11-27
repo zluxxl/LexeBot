@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import type { PublishedApp } from "../../shared/published-apps";
 import { WEBSITE_PREVIEW_PREFIX } from "../../shared/websites";
 import { isAppOrigin } from "./web-panels";

@@ -24,7 +24,7 @@ export function withSource(url: string, source: string): string {
 }
 export const LICENSE_URL = `${APP_REPOSITORY}/blob/main/LICENSE`;
 
-// LexeBot: changed from OpenMausBot. LexeBot counts its own updates; a person reads this name wherever a version is
+// LexeBot: changed from the original. LexeBot counts its own updates; a person reads this name wherever a version is
 // shown. The number underneath stays the code base's own, which the app's compatibility checks compare.
 export const RELEASE_NAME = "Update 10 (Beta)";
 
@@ -46,7 +46,7 @@ export function platformLabel(platform?: string): string | null {
   return (platform && PLATFORM_NAMES[platform]) ?? null;
 }
 
-// LexeBot: changed from OpenMausBot. A link to upstream's own sites opens nothing; its license and notice stay reachable.
+// LexeBot: changed from the original. A link to upstream's own sites opens nothing; its license and notice stay reachable.
 const UPSTREAM_HOST = new RegExp("(^|[.])(openmausbot[.]com|mausbot[.](com|si|cloud))$", "i");
 const UPSTREAM_ATTRIBUTION = new RegExp("^/milind-soni/OpenMausBot/blob/main/(LICENSE|NOTICE)$");
 export function upstreamLink(link: string): boolean {

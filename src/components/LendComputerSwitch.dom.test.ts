@@ -1,5 +1,5 @@
 // @vitest-environment happy-dom
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // "Let <server>'s bots use this computer" in each place it shows, over a stand-in for main's lend:* bridge: the Screen
 // panel on a server's own page (not lent, lent, waiting, permission missing, can't be lent, Cloud or team), the browser
 // with no app, this app's own page, and the add form.

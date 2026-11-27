@@ -206,7 +206,7 @@ export function SidebarPopoverMenu({
   renderTrigger: (state: { open: boolean }) => React.ReactNode;
 }) {
   const [open, setOpen] = useState(false);
-  // LexeBot: changed from OpenMausBot. On a phone the menu is a sheet from the bottom (phone/PhoneMenuSheet.tsx).
+  // LexeBot: changed from the original. On a phone the menu is a sheet from the bottom (phone/PhoneMenuSheet.tsx).
   const phone = useMediaQuery(PHONE_LAYOUT, false);
   const [pinned, setPinned] = useState(false);
   const [submenu, setSubmenu] = useState<string | null>(null);

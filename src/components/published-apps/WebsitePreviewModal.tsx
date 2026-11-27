@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: full in-app live preview modal for browsing a website directly inside the Website Hub
 // with Desktop / Mobile viewport switching and one-click handoff to the bot chat.
 import { useEffect, useRef, useState } from "react";

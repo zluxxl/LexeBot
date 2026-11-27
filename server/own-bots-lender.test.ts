@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: on a server that is one person's own, that person's bots use the computers they lend in every turn, while only
 // their own devices are signed in. The pieces that decide it and what a bot is told, each tested on its own; the whole
 // path (a routine's run reading, writing and running a command on a lent computer) is server/own-server-computers.e2e.test.ts.

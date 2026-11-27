@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: on a hosted account all of a person's bots share one computer on the own server, so a program one bot starts
 // there is the same one another bot is asked about. Elsewhere each bot keeps its own.
 import { expect, it } from "vitest";

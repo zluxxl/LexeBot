@@ -18,7 +18,7 @@ let pending: Array<(ph: PostHog) => void> = [];
 // Outranks storage, so a rejected write cannot lose an opt-out.
 let choice: boolean | undefined;
 
-// LexeBot: changed from OpenMausBot. Security: no usage analytics leave this computer, whatever a stored switch says.
+// LexeBot: changed from the original. Security: no usage analytics leave this computer, whatever a stored switch says.
 const ANALYTICS_REMOVED = true;
 
 export function analyticsEnabled(): boolean {

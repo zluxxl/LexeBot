@@ -44,7 +44,7 @@ const readCommandLine = (pid) =>
  * server; until its client has read the saved policy nothing is known, and unknown counts as no.
  */
 export function remotePolicyAllows({ managed, client }) {
-  // LexeBot: changed from OpenMausBot. Security: this computer never shares itself on a tailnet.
+  // LexeBot: changed from the original. Security: this computer never shares itself on a tailnet.
   if (LOCAL_ONLY) return false;
   return !managed || (client?.policyKnown?.() === true && client.policy()?.remoteAccess !== false);
 }

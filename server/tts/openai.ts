@@ -140,7 +140,7 @@ export function synthesize(
   });
 }
 
-// LexeBot: changed from OpenMausBot. Dictation and spoken turns are heard through OpenAI alone.
+// LexeBot: changed from the original. Dictation and spoken turns are heard through OpenAI alone.
 export const OPENAI_TRANSCRIBE_MODELS = ["gpt-4o-mini-transcribe", "whisper-1"] as const;
 const TRANSCRIBE_API = "https://api.openai.com/v1/audio/transcriptions";
 

@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // The phone's home: a messenger-style list of the bots and rooms (name, last line, time, who is at work), a button for a
 // new bot, and the bar at the bottom with Bots, Inbox, Team and Settings. It replaces the sidebar below Tailwind's md
 // breakpoint (App.tsx); on a computer the sidebar stays as it was.

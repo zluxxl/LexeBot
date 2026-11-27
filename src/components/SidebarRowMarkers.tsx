@@ -59,7 +59,7 @@ export function RowStatusText({ working = false, failed = false, unread }: { wor
 
 /** The bot's main thread ("Set as main thread"): one mark for every list of its threads. It never shrinks, so a long
  * title is cut short before it. */
-// LexeBot: changed from OpenMausBot — keep MainThreadMark subtle so it does not crowd sidebar thread titles.
+// LexeBot: changed from the original — keep MainThreadMark subtle so it does not crowd sidebar thread titles.
 export function MainThreadMark({ className }: { className?: string }) {
   const label = t("sidebar.bot.simple.mainThread");
   return <span role="img" data-main-thread-mark="" aria-label={label} title={label}

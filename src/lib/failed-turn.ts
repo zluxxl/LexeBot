@@ -25,7 +25,7 @@ export function claudeUpdateTarget(engine: InstanceInfo | undefined): InstanceIn
   return engine?.driverKind === "claudeAgent" && !engine.readOnly ? engine : undefined;
 }
 
-// LexeBot: changed from OpenMausBot — match the active thread's engine when a thread overrides the bot default.
+// LexeBot: changed from the original — match the active thread's engine when a thread overrides the bot default.
 export function botEngine(bot: Bot | undefined, instances: InstanceInfo[]): InstanceInfo | undefined {
   if (!bot) return undefined;
   const selection = bot.tasks?.find((task) => task.threadId === bot.threadId)?.modelSelection ?? bot.modelSelection;

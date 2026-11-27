@@ -525,7 +525,7 @@ export interface CursorAvatarProps {
   gradient?: [string, string, string]
   picture?: string | null
   eyeColor?: string
-  /** LexeBot: changed from OpenMausBot. A small point of light in each eye, which moves and blinks with it. */
+  /** LexeBot: changed from the original. A small point of light in each eye, which moves and blinks with it. */
   eyeGlint?: boolean
   title?: string | null
   className?: string

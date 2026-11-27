@@ -92,7 +92,7 @@ export function createTtsRoutes(deps: TtsRouteDeps): RouteHandler {
         req.resume();
         return json(res, 400, { error: "content-type must be audio/wav" });
       }
-      // LexeBot: changed from OpenMausBot. Speech is heard on this server itself where its speech folder is there
+      // LexeBot: changed from the original. Speech is heard on this server itself where its speech folder is there
       // (tts/local-speech.ts); elsewhere, and when that fails, through OpenAI with the OpenAI key from Settings → AI.
       const local = deps.localSpeech ?? localSpeech;
       const hearsHere = local.ready();

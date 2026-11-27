@@ -1,4 +1,4 @@
-# LexeBot: changed from OpenMausBot.
+# LexeBot: changed from the original.
 # LexeBot harness server — hosted/self-hosted tenant image, and the
 # OMB Cloud Pro home machine (docs/cloud-pro.md).
 #

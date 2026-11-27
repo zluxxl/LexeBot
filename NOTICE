@@ -2,7 +2,7 @@ LexeBot
 LexeBot is a modified version of OpenMausBot (https://github.com/milind-soni/OpenMausBot),
 used under the Apache License, Version 2.0. It is renamed, it does not contact the
 OpenMausBot project's services, and it is not affiliated with or endorsed by that
-project. Code files changed from the original carry a "changed from OpenMausBot" note;
+project. Code files changed from the original carry a "changed from the original" note;
 changed files that cannot hold one are listed in CHANGES.md; the rest were only renamed
 by scripts/lexebot-rename.mjs. The original notices follow.
 

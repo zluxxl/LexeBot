@@ -82,7 +82,7 @@ describe("shared computer authority and lifecycle", () => {
     const operation = { computer_id: computer.id, action: "computer_tools" as const };
     const lent = registration({ computer: true }); lent.id = computer.id; broker.register(lent, alice, secret);
     const result = broker.request(operation, alice.person, () => true);
-    // LexeBot: changed from OpenMausBot, where a second action was refused at once. It waits its turn (several bots of one
+    // LexeBot: changed from the original, where a second action was refused at once. It waits its turn (several bots of one
     // person use a computer side by side); a waiting action whose turn ends is told nothing was done.
     const second = broker.request(operation, alice.person, () => true);
     let thirdTurnLive = true;

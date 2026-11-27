@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 // The desktop bundle served from OMB_STATIC_DIR: content types, cache rules and the SPA fallback.
 import { readFileSync, realpathSync } from "node:fs";
 import type { ServerResponse } from "node:http";

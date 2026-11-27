@@ -62,7 +62,7 @@ export function NewAutomation({ initialText = "", onClose, onSetUpYourself }: {
           <>
             <div role="radiogroup" aria-label={t("automations.newBox.when")} className="mt-4 space-y-2">
               {choice("schedule", t("automations.newBox.onSchedule"), CalendarClock)}
-              {/* LexeBot: changed from OpenMausBot. No "when something happens in an app": those events come only through
+              {/* LexeBot: changed from the original. No "when something happens in an app": those events come only through
                   the original makers' service, which this app never contacts, so such an automation would never run. */}
               {choice("webhook", t("automations.newBox.whenApp"), Share2)}
             </div>

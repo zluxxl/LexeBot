@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { t } from "@/lib/i18n";
 import type { LocaleKey } from "@/locales";
 import { type Bot } from "@/state/store";

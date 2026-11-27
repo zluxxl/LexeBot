@@ -139,7 +139,7 @@ describe("composer call button", () => {
     expect(fixture.startCall).not.toHaveBeenCalled();
   });
 
-  // LexeBot: changed from OpenMausBot. One click always calls: with no voice set up the button starts a Live call.
+  // LexeBot: changed from the original. One click always calls: with no voice set up the button starts a Live call.
   it("starts a Live call at once when no voice is set up, instead of explaining what is missing", () => {
     fixture.config = { tts: { configured: false } };
     const getUserMedia = vi.fn(() => new Promise<MediaStream>(() => {}));

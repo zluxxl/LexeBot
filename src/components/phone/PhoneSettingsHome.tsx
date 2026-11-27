@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // Settings' first page on a phone: the account on top, then what a phone person changes most (notifications and
 // language, look, AI, devices), everything else folded under "More settings", and signing out at the end.
 import { useState, type ReactNode } from "react";

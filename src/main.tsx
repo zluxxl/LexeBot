@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { StrictMode } from "react";
 import { watchForNewBuild } from "./lib/fresh-build";
 import { createRoot } from "react-dom/client";

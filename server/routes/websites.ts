@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: public REST routes (`/api/websites`) and internal bot-tool route (`/api/internal/websites`)
 // for the Website Hub.
 import type { ServerResponse } from "node:http";

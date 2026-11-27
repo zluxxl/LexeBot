@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { companionBridge } from "@/lib/companion-bridge";
 import {
   useCallback,

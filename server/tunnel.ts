@@ -273,7 +273,7 @@ export function startTunnel(options: {
   fetchImpl?: typeof fetch;
   onState?: (state: ManagedTunnelState) => void;
 }): RunningTunnel {
-  // LexeBot: changed from OpenMausBot. Security: this server never gets a public address.
+  // LexeBot: changed from the original. Security: this server never gets a public address.
   if (LOCAL_ONLY) throw new LocalOnlyError("The public tunnel");
   const env = options.env ?? process.env;
   const originPort = Number(env.OMB_TUNNEL_ORIGIN_PORT || MANAGED_COMPANION_ORIGIN_PORT);

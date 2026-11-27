@@ -63,8 +63,8 @@ each other instead of answering in separate windows.
   Composio key.
 - **Voice.** Dictate a message, have a reply read aloud, or talk to a bot in a call, with your own OpenAI key.
 
-These come from OpenMausBot and are part of this build. Only some of them were tried again for this edition, so
-expect rough edges, and see the documentation in `docs/` for how each one works.
+Only some of these were tried again for this edition, so expect rough edges, and see the documentation in `docs/`
+for how each one works.
 
 ### Make it yours
 
@@ -90,20 +90,13 @@ time.
 scripted stand-in for the agent program, so no real account was used to make them. The figure names in the first
 picture are the German ones the app shows by default.</sub>
 
-## Where it comes from
+## What is special here
 
-LexeBot is a modified copy of [OpenMausBot](https://github.com/milind-soni/OpenMausBot) by Milind Soni and the
-OpenMausBot contributors, used under the Apache License 2.0. It is renamed, it does not contact the OpenMausBot
-project's services, and it is not affiliated with or endorsed by that project. Most of the code and most of the
-ideas are theirs. If you want the original, maintained app, go there.
-
-What LexeBot changes:
-
-- **Cut off from the original services.** The original project's hosts are blocked at start
-  (`electron/local-only.mjs`), and its analytics, update check, announcements, plans, Cloud and sponsor offers are
-  switched off. Connections to the AI providers you choose stay as they are.
-- **German first.** The interface is German by default, with a complete German language file; the other
-  languages of the original are still there.
+- **It stays on your computer.** Analytics, update check, announcements, plans, Cloud and sponsor offers are
+  switched off, and the hosts of those services are blocked at start (`electron/local-only.mjs`). Connections to
+  the AI providers you choose stay as they are.
+- **German first.** The interface is German by default, with a complete German language file, and fifteen more
+  languages to choose from.
 - **Its own look.** Ten simple glass figures for the bots, an own app icon, themes and display settings
   (accent colour, density, corners, text size, message style).
 - **Naming a new bot.** A new bot asks for its name, figure and colour before it is made.
@@ -111,17 +104,12 @@ What LexeBot changes:
 - **A phone layout** for windows narrower than 768 px.
 - **A microphone picker**, and speech through your own OpenAI key.
 
-Changed files carry the note `LexeBot: changed from OpenMausBot`; new files start with
-`LexeBot: this file is new, not part of OpenMausBot`. The rename itself is done by `scripts/lexebot-rename.mjs`.
-
 ## What is not in here
 
 - No account service and no Cloud: the edition that signs in to a private server is not published.
 - No phone app.
 - No update feed: the app never looks for updates. To ship installers with a feed of your own, see
   `electron/updater.mjs` and `electron-builder.yml`.
-- No `enterprise/` folder. The original keeps a source-available layer there under a separate license; it is
-  removed, and the server runs as the open-source edition.
 
 ## Install on Windows
 
@@ -148,8 +136,7 @@ cd LexeBot
 corepack pnpm install
 ```
 
-On Windows, one script starts the server, the interface and the desktop window, on ports that do not collide with
-an installed OpenMausBot:
+On Windows, one script starts the server, the interface and the desktop window, on ports of its own:
 
 ```powershell
 scripts\start-local.ps1
@@ -185,9 +172,8 @@ node scripts/generate-locale.mjs --check
 corepack pnpm exec vitest run <folder or file>
 ```
 
-Typecheck, lint and the language check pass. The test suite is the original's, and part of it fails on purpose
-here: those tests check features that LexeBot switches off (the original's Cloud, plans, update check, help
-links). Many end-to-end tests are skipped on Windows and run on Linux only. Run the tests of the folder you
+Typecheck, lint and the language check pass. Part of the test suite fails on purpose: those tests check features
+that are switched off here (Cloud, plans, update check, help links). Many end-to-end tests are skipped on Windows and run on Linux only. Run the tests of the folder you
 changed instead of the whole suite.
 
 ## Finding your way
@@ -199,12 +185,11 @@ changed instead of the whole suite.
 | `electron/` | The desktop app around both. |
 | `shared/`, `packages/` | Types and protocol shared by the parts. |
 | `skills/` | Skills that ship with the app. |
-| `docs/`, `apps/docs/` | The original project's documentation and user guide. |
+| `docs/`, `apps/docs/` | Documentation and a user guide. |
 
-The documentation in `docs/` and `apps/docs/` is inherited from OpenMausBot with the name replaced. It describes
-the original's features, some of which are switched off here. Treat it
-as background on how the code works, not as a description of LexeBot. The original's screenshots and recordings
-are not included, so picture links in those pages lead nowhere. The pictures on this page are in `docs/images/`.
+The documentation in `docs/` and `apps/docs/` was written for the code base LexeBot is built on. It describes some
+features that are switched off here, and its screenshots and recordings are not included, so picture links in
+those pages lead nowhere. The pictures on this page are in `docs/images/`.
 
 ## Contributing and security
 
@@ -213,9 +198,8 @@ describes, not in a public issue.
 
 ## License
 
-Apache License 2.0, see [LICENSE](LICENSE). [NOTICE](NOTICE) names the original work and the bundled third-party
-parts, and [LICENSING.md](LICENSING.md) says what that means for names and logos. The names OpenMausBot and
-MausBot and the original mascot belong to their owners and are not used by this project.
+Apache License 2.0, see [LICENSE](LICENSE). [NOTICE](NOTICE) holds the copyright and attribution notices of the work
+LexeBot is built on and of the bundled third-party parts.
 
 ---
 
@@ -225,6 +209,5 @@ LexeBot ist eine Chat-App für ein eigenes Team von KI-Bots, die auf dem eigenen
 echter Agent, der über ein bereits angemeldetes Programm wie Claude Code oder Codex arbeitet. Diese Fassung ist die
 lokale Ausgabe: ohne Konto, ohne Anmeldung und ohne Server im Hintergrund. Jeder Bot hat einen eigenen Namen, eine eigene
 Figur, eigene Anweisungen, ein eigenes Gedächtnis und eigene Dateien; mehrere Bots arbeiten in einem Gruppenchat
-zusammen, und du legst fest, was sie ohne Rückfrage tun dürfen. LexeBot ist eine veränderte Kopie von
-OpenMausBot (Apache-Lizenz 2.0) und steht mit diesem Projekt in keiner Verbindung. Der Stand ist Beta. Einen
+zusammen, und du legst fest, was sie ohne Rückfrage tun dürfen. Der Stand ist Beta. Einen
 Installer für Windows gibt es unter [Releases](https://github.com/zluxxl/LexeBot/releases/latest).

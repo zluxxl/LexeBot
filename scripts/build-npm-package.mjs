@@ -35,7 +35,7 @@ if (existsSync(enterpriseBundle)) {
   }
 }
 cpSync(join(root, "LICENSE"), join(out, "LICENSE"));
-// LexeBot: changed from OpenMausBot. The attribution notices travel with every copy (Apache License 2.0, section 4d).
+// LexeBot: changed from the original. The attribution notices travel with every copy (Apache License 2.0, section 4d).
 cpSync(join(root, "NOTICE"), join(out, "NOTICE"));
 
 // The bin lives next to the bundle so serverEntry() finds index.js by path.

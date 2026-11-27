@@ -1,4 +1,4 @@
-// LexeBot: changed from OpenMausBot.
+// LexeBot: changed from the original.
 import { userError } from "../user-errors.ts";
 import { basename, join } from "node:path";
 import { pipeline } from "node:stream/promises";

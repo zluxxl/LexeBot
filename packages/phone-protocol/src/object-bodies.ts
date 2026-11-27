@@ -157,7 +157,7 @@ export const SHAPE_BODIES: Record<Exclude<MascotBodyId, "cursor">, AvatarDefinit
 /** The engine definition a body is drawn from, or undefined for the cursor and the festival bodies. */
 export function engineBody(id: unknown): AvatarDefinition | undefined {
   if (typeof id !== "string") return undefined;
-  // LexeBot: changed from OpenMausBot. The ten catalog shapes are LexeBot's own glass figures, which the catalog's own
+  // LexeBot: changed from the original. The ten catalog shapes are LexeBot's own glass figures, which the catalog's own
   // renderer draws; only the object avatars still come from the engine.
   if (Object.hasOwn(OBJECT_BODIES, id)) return (OBJECT_BODIES as Record<string, AvatarDefinition>)[id];
   return undefined;

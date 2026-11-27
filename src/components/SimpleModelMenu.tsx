@@ -334,7 +334,7 @@ export function SimpleModelMenu(props: SimpleModelMenuProps) {
           )}
           {top && menu.groups.length > 0 && <div role="separator" className={MENU_SEPARATOR} />}
 
-          {/* LexeBot: changed from OpenMausBot — render inactive sign-in/setup providers as quiet single rows below ready models. */}
+          {/* LexeBot: changed from the original — render inactive sign-in/setup providers as quiet single rows below ready models. */}
           {menu.groups.map((group, index) => {
             const labelId = `${idPrefix}-group-${index}`;
             const compactAction = group.body.kind === "signIn" || group.body.kind === "setUp";

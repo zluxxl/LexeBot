@@ -38,7 +38,7 @@ const featureRouteModules = ["data/routes.ts", "workspace-backup-http.ts", "clou
 const serverSource = [join(ROOT, "server", "index.ts"), ...routeModules, ...featureRouteModules]
   .map((file) => readFileSync(file, "utf8")).join("\n");
 const hooksSource = readFileSync(join(ROOT, "server", "webhook-ingress.ts"), "utf8");
-// LexeBot: changed from OpenMausBot. The enterprise layer is not part of this repository, so its routes are read only where that folder exists.
+// LexeBot: changed from the original. The enterprise layer is not part of this repository, so its routes are read only where that folder exists.
 const hostedFile = join(ROOT, "enterprise", "server", "workspace-access.ts");
 const hostedSource = existsSync(hostedFile) ? readFileSync(hostedFile, "utf8") : "";
 // Only constants named in the public handler's accepted-path guard are routes.

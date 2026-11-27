@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: sleek mobile top banner showing a bot's short finish summary (or urgent alert) in-app.
 import { useEffect, useRef, useState } from "react";
 import { AlertTriangle, CheckCircle2, CircleHelp, HandHelping, X } from "lucide-react";

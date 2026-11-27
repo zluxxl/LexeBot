@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 import { NotebookText } from "lucide-react";
 
 import { toggleBotSheet, useBotSheetCounts, useBotSheetPanel } from "@/lib/bot-sheet";

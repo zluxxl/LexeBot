@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: built-in `website_catalog` tool on the agents MCP server. Lets bots register websites
 // they build, assign categories/clients/purposes/statuses, and organize multiple websites at once.
 import type { ToolCallContext, ToolCallResult } from "./agents-call.ts";

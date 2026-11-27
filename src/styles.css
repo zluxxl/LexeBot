@@ -4019,7 +4019,7 @@ button:disabled.bg-danger {
 :root[data-reduced-motion="true"] .thread-tab-indicator { animation: none !important; transition: none !important; }
 
 /* == LexeBot looks ===========================================================
-   LexeBot: this section is new, not part of OpenMausBot. Eight own skins and the extra look settings of Settings >
+   LexeBot: this section is new, new in LexeBot. Eight own skins and the extra look settings of Settings >
    Darstellung (src/lib/lexe-look.ts). A skin may bring its own background as `--skin-backdrop`; it is painted behind
    the chat (`main.bg-app`) and the bars over it go translucent, as in Aurora.
    =========================================================================== */

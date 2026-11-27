@@ -1,4 +1,4 @@
-// LexeBot: this file is new, not part of OpenMausBot.
+// LexeBot: this file is new.
 // LexeBot: speech is heard on this server itself when its speech folder is there (OMB_SPEECH_DIR): the open
 // transcribe.cpp library and the Parakeet Ultra model, the pair T3 Code dictates with. No key, no service, nothing
 // leaves the server. The folder is staged by the server image (Dockerfile, stage `speech`); a place without it keeps
