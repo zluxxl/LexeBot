@@ -1,6 +1,12 @@
+<div align="center">
+
 # LexeBot
 
-A chat app for your own team of AI bots, running on your computer.
+**A chat app for your own team of AI bots, running on your computer.**
+
+<img src="docs/images/figures.png" alt="The ten glass figures a bot can wear: Dot, Bean, Curl, Bear, Cat, Drop, Sprout, Imp, Cloud and Flame" width="860">
+
+</div>
 
 Every chat in the sidebar is a real agent. It runs through an agent program you already have signed in on your
 machine, such as [Claude Code](https://claude.com/claude-code) or [Codex](https://github.com/openai/codex), and each
@@ -12,6 +18,76 @@ sign-in and no hosted service behind it.
 
 > **Status: beta, a personal project.** It is used daily on Windows 11. Nothing here is a finished product, and
 > there are no ready-made installers: you build it from source.
+
+<div align="center">
+<img src="docs/images/chat.png" alt="The LexeBot window: the bots and a group chat in the sidebar, and a chat in which the bot Nova drafts a newsletter with a comparison table" width="900">
+</div>
+
+## What you can do with it
+
+### Give every job its own bot
+
+Each bot is a contact with its own name, figure and colour, its own instructions, its own memory and its own
+files. One writes, one plans, one keeps the numbers. You pick the model per bot from the agent programs signed in
+on your computer. A reply can hold lists, tables and code, and the composer offers a likely next answer that you
+take with <kbd>Tab</kbd>.
+
+<div align="center">
+<img src="docs/images/new-bot.png" alt="The New bot dialog: a name, ten figures and twelve colours to choose from" width="760">
+</div>
+
+### Put several bots in one room
+
+A group chat is a room for a piece of work. You bring a bot in with `@`, and when you name two or more they work
+at the same time. Every bot sees what the others said, so the planner, the designer and the bookkeeper build on
+each other instead of answering in separate windows.
+
+<div align="center">
+<img src="docs/images/room.png" alt="A group chat named Launch week, in the dark Lexe Gold theme, where three bots answer in turn" width="900">
+</div>
+
+### Let them work, and decide what they may do
+
+- **Approval levels.** Four levels per bot, from asking before every action to full access. What a bot asks
+  arrives as a card in the chat.
+- **A chief of staff.** The first bot, LexeBot, knows the others. Give it a task and it hands the work to the bot
+  that fits, and it looks in when a run stops.
+- **Memory.** A bot keeps notes about you and its work between conversations, in plain files you can read and
+  edit.
+- **Skills.** Reusable instructions a bot loads when a task calls for them. You can write your own.
+- **Automations.** A bot can run on a schedule, for example a report every weekday morning, with nobody typing.
+- **Files and pages.** Bots work in their own folders, show what they made in the chat, and can publish a small
+  page or app that you open inside LexeBot.
+- **Connected apps and keys.** Keys are kept in a vault. Apps such as mail or calendar connect through your own
+  Composio key.
+- **Voice.** Dictate a message, have a reply read aloud, or talk to a bot in a call, with your own OpenAI key.
+
+These come from OpenMausBot and are part of this build. Only some of them were tried again for this edition, so
+expect rough edges, and see the documentation in `docs/` for how each one works.
+
+### Make it yours
+
+Some twenty themes, from quiet daylight to neon, plus your own accent colour, background, density, corners and
+text size. A bot can also restyle the app for you when you ask it to.
+
+<div align="center">
+<img src="docs/images/themes.png" alt="Settings, Appearance: light or dark, and a grid of themes" width="900">
+</div>
+
+### Use it in a narrow window
+
+Below 768 pixels the app switches to a phone layout: a list of your bots and rooms, a tab bar, and one chat at a
+time.
+
+<div align="center">
+<img src="docs/images/phone-home.png" alt="The phone layout: the list of bots and rooms" width="270">
+&nbsp;&nbsp;
+<img src="docs/images/phone-chat.png" alt="The phone layout: one chat" width="270">
+</div>
+
+<sub>About the pictures: the interface is the real app, in English. The conversations are demo text, played by a
+scripted stand-in for the agent program, so no real account was used to make them. The figure names in the first
+picture are the German ones the app shows by default.</sub>
 
 ## Where it comes from
 
@@ -112,8 +188,8 @@ changed instead of the whole suite.
 
 The documentation in `docs/` and `apps/docs/` is inherited from OpenMausBot with the name replaced. It describes
 the original's features, some of which are switched off here. Treat it
-as background on how the code works, not as a description of LexeBot. Its screenshots and recordings are not
-included, so picture links in those pages lead nowhere.
+as background on how the code works, not as a description of LexeBot. The original's screenshots and recordings
+are not included, so picture links in those pages lead nowhere. The pictures on this page are in `docs/images/`.
 
 ## Contributing and security
 
@@ -132,6 +208,8 @@ MausBot and the original mascot belong to their owners and are not used by this 
 
 LexeBot ist eine Chat-App für ein eigenes Team von KI-Bots, die auf dem eigenen Computer läuft. Jeder Chat ist ein
 echter Agent, der über ein bereits angemeldetes Programm wie Claude Code oder Codex arbeitet. Diese Fassung ist die
-lokale Ausgabe: ohne Konto, ohne Anmeldung und ohne Server im Hintergrund. LexeBot ist eine veränderte Kopie von
+lokale Ausgabe: ohne Konto, ohne Anmeldung und ohne Server im Hintergrund. Jeder Bot hat einen eigenen Namen, eine eigene
+Figur, eigene Anweisungen, ein eigenes Gedächtnis und eigene Dateien; mehrere Bots arbeiten in einem Gruppenchat
+zusammen, und du legst fest, was sie ohne Rückfrage tun dürfen. LexeBot ist eine veränderte Kopie von
 OpenMausBot (Apache-Lizenz 2.0) und steht mit diesem Projekt in keiner Verbindung. Der Stand ist Beta; fertige
 Installer gibt es nicht, die App wird aus dem Quelltext gebaut.

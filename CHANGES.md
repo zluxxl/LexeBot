@@ -62,3 +62,10 @@ has no place for such a note (data, documents, pictures), so they are named here
 
 ## New
 
+- `docs/images/chat.png`
+- `docs/images/figures.png`
+- `docs/images/new-bot.png`
+- `docs/images/phone-chat.png`
+- `docs/images/phone-home.png`
+- `docs/images/room.png`
+- `docs/images/themes.png`
